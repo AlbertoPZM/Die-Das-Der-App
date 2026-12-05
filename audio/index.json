@@ -1,0 +1,68 @@
+{
+"Batterie": {
+"a": "Bleibein",
+"f": "batterie.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Batterie.ogg"
+},
+"Blatt": {
+"a": "Kampy",
+"f": "blatt.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Blatt.ogg"
+},
+"Brot": {
+"a": "Kampy",
+"f": "brot.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Brot.ogg"
+},
+"Gebäude": {
+"a": "Jeuwre",
+"f": "gebaeude.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Geb%C3%A4ude.ogg"
+},
+"Idee": {
+"a": "Jeuwre",
+"f": "idee.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Idee.ogg"
+},
+"Jacke": {
+"a": "Kampy",
+"f": "jacke.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Jacke.ogg"
+},
+"Keller": {
+"a": "Jeuwre",
+"f": "keller.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Keller.ogg"
+},
+"Kuchen": {
+"a": "Kampy",
+"f": "kuchen.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Kuchen.ogg"
+},
+"Stau": {
+"a": "Jeuwre",
+"f": "stau.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Stau.ogg"
+},
+"Vertrauen": {
+"a": "Jeuwre",
+"f": "vertrauen.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Vertrauen.ogg"
+},
+"Zitrone": {
+"a": "Kampy",
+"f": "zitrone.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Zitrone.ogg"
+}
+}
