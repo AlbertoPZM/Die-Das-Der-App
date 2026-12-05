@@ -6,9 +6,10 @@ sección "Hörbeispiele", la descarga de Commons, la convierte a mp3 y guarda
 audio/<palabra>.mp3 más audio/index.json con autor y licencia de cada archivo.
 Se puede correr varias veces: solo descarga lo que falta.
 """
-import json, os, re, subprocess, sys, time, urllib.parse, urllib.request
+import collections, json, os, re, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
 
-UA = "DerDieDasStudyApp/1.0 (personal study app; GitHub Actions)"
+REPO = os.environ.get("GITHUB_REPOSITORY", "AlbertoPZM/Die-Das-Der-App")
+UA = f"DerDieDasStudyApp/1.1 (https://github.com/{REPO}; personal vocabulary app) python-urllib"
 OUT = "audio"
 os.makedirs(OUT, exist_ok=True)
 
@@ -25,6 +26,30 @@ def api(base, params):
             print("  reintento", attempt + 1, e)
             time.sleep(3 * (attempt + 1))
     return {}
+
+
+def download(url, path):
+    """Descarga con pausas: si Wikimedia pide esperar (429), espera y reintenta."""
+    wait = 5
+    for attempt in range(6):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=60) as r, open(path, "wb") as f:
+                f.write(r.read())
+            return None
+        except urllib.error.HTTPError as e:
+            if e.code in (429, 503):
+                ra = e.headers.get("Retry-After")
+                pause = int(ra) if ra and ra.isdigit() else wait
+                print(f"    Wikimedia pide esperar {pause}s")
+                time.sleep(min(pause, 120))
+                wait = min(wait * 2, 120)
+                continue
+            return f"HTTP {e.code}"
+        except Exception as e:
+            time.sleep(wait)
+            last = str(e)
+    return "demasiados reintentos"
 
 
 def words_from_app():
@@ -83,10 +108,8 @@ def main():
             text = revs[0]["slots"]["main"]["content"]
             sec = german_section(text)
             h = sec.find("{{Hörbeispiele}}")
-            if h < 0:
-                continue
-            line = sec[h : sec.find("\n", h) if sec.find("\n", h) > 0 else None]
-            a = re.search(r"\{\{Audio\|([^|}]+)", line)
+            part = sec[h:] if h >= 0 else sec
+            a = re.search(r"\{\{Audio\|([^|}]+)", part)
             if a:
                 found[page["title"]] = a.group(1).strip()
         time.sleep(0.5)
@@ -114,6 +137,8 @@ def main():
 
     # 3) Descargar y convertir a mp3
     ok = 0
+    fails = collections.Counter()
+    print(f"Commons dio datos de {sum(1 for t in names.values() if t in info)} archivos")
     for w, title in names.items():
         ii = info.get(title)
         if not ii:
@@ -123,9 +148,11 @@ def main():
         fname = slug(w) + ".mp3"
         tmp = os.path.join(OUT, "_tmp" + os.path.splitext(src)[1])
         try:
-            req = urllib.request.Request(src, headers={"User-Agent": UA})
-            with urllib.request.urlopen(req, timeout=60) as r, open(tmp, "wb") as f:
-                f.write(r.read())
+            err = download(src, tmp)
+            if err:
+                fails[err] += 1
+                print("  falló", w, err)
+                continue
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", tmp,
                             "-ac", "1", "-ar", "44100", "-b:a", "64k",
                             os.path.join(OUT, fname)], check=True)
@@ -138,14 +165,19 @@ def main():
             ok += 1
             print("  ok", w)
         except Exception as e:
+            fails[type(e).__name__] += 1
             print("  falló", w, e)
         finally:
             if os.path.exists(tmp):
                 os.remove(tmp)
-        time.sleep(0.2)
+        time.sleep(1.5)
+        if ok and ok % 25 == 0:
+            json.dump(index, open(idx_path, "w", encoding="utf-8"), ensure_ascii=False, indent=0, sort_keys=True)
 
     json.dump(index, open(idx_path, "w", encoding="utf-8"), ensure_ascii=False, indent=0, sort_keys=True)
     print(f"Listo: {ok} nuevas, {len(index)} palabras con audio en total")
+    if fails:
+        print("Fallos:", dict(fails))
 
 
 if __name__ == "__main__":
