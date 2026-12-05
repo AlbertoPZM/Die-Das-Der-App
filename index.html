@@ -63,6 +63,14 @@ input{font:inherit;color:inherit}
 .vopt b{font-weight:700}
 .vopt span{font-size:14px;color:var(--mut)}
 .vopt.on{box-shadow:0 0 0 2px var(--der)}
+.spk.real{color:var(--ink)}
+.spk.real::after{content:"";position:absolute;width:7px;height:7px;border-radius:50%;background:var(--das);margin:-14px 0 0 18px}
+.spk{position:relative}
+.cred{margin-top:10px}
+.cred summary{cursor:pointer;font-weight:600;min-height:32px}
+.cred div{max-height:260px;overflow-y:auto}
+.cred p{margin:4px 0;font-size:14px;overflow-wrap:anywhere}
+.cred a{color:var(--der)}
 .wrow{position:relative;display:flex;align-items:center;justify-content:center;gap:4px;max-width:100%}
 .wrow .word{min-width:0}
 .spk{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;color:var(--mut);flex:none;margin-left:-8px}
@@ -112,6 +120,8 @@ input{font:inherit;color:inherit}
 .row .sub.on{color:var(--der)}
 .mbar{height:5px;border-radius:3px;background:var(--card2);margin-top:8px;overflow:hidden}
 .mbar i{display:block;height:100%;background:var(--das)}
+.row .main.open{text-align:left;padding:0;cursor:pointer}
+.row .main.open h3::after{content:" ›";color:var(--mut);font-weight:600}
 .chk{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--card2);flex:none}
 .chk svg{width:20px;height:20px;stroke:var(--mut);stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}
 .chk.on{background:color-mix(in srgb,var(--der) 22%,transparent)}
@@ -327,6 +337,9 @@ if(hasTTS){pickVoice();try{speechSynthesis.addEventListener('voiceschanged',pick
 function say(text){if(!hasTTS)return;try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang=VOICE?VOICE.lang:'de-DE';if(VOICE)u.voice=VOICE;u.rate=.9;speechSynthesis.speak(u)}catch(e){}}
 function unlock(){if(unlocked)return;unlocked=true;ac();if(hasTTS){try{const u=new SpeechSynthesisUtterance(' ');u.volume=0;speechSynthesis.speak(u)}catch(e){}}}
 addEventListener('pointerdown',unlock,{capture:true});addEventListener('keydown',unlock,{capture:true});
+let AUD={},curAudio=null;
+try{fetch('audio/index.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).then(j=>{AUD=j&&typeof j==='object'?j:{};if($('v-set').classList.contains('on'))renderSet();else if(mode==='q'&&cur&&!cur.empty&&AUD[cur.w]){const s=document.querySelector('#card .spk');if(s)s.classList.add('real')}}).catch(()=>{})}catch(e){}
+function playRec(w){const a=AUD[w.w];if(!a||!a.f)return false;try{if(hasTTS)speechSynthesis.cancel();if(curAudio)curAudio.pause();curAudio=new Audio('audio/'+encodeURIComponent(a.f));const p=curAudio.play();if(p&&p.catch)p.catch(()=>{});return true}catch(e){return false}}
 const phrase=(w,g)=>(w.fr?w.fr[0]+' ':'')+CASES[w.c][g]+' '+form(w,w.c)+(w.fr?w.fr[1]:'');
 
 function showCard(){
@@ -344,7 +357,7 @@ function showCard(){
   pillState();
   const fr=w.fr?`<div class="frame"><span class="case">${CASES[w.c].name}</span>${esc(w.fr[0])} ___</div>`:'';
   const f=form(w,w.c);
-  card.innerHTML=`<div class="tint" id="tint"></div>${rev?'<div class="top-note">Repaso</div>':''}${fr}<div class="wrow"><button class="spk" data-act="spk" aria-label="Escuchar"><svg viewBox="0 0 24 24"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></svg></button><div class="word ${wc(f)}">${esc(f)}${w.fr?esc(w.fr[1]):''}</div></div><div class="tr">${S.set.show==='always'?esc(tr(w)):''}</div>${segs(w.k)}`;
+  card.innerHTML=`<div class="tint" id="tint"></div>${rev?'<div class="top-note">Repaso</div>':''}${fr}<div class="wrow"><button class="spk ${AUD[w.w]?'real':''}" data-act="spk" aria-label="Escuchar"><svg viewBox="0 0 24 24"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></svg></button><div class="word ${wc(f)}">${esc(f)}${w.fr?esc(w.fr[1]):''}</div></div><div class="tr">${S.set.show==='always'?esc(tr(w)):''}</div>${segs(w.k)}`;
   void card.offsetWidth;card.classList.add('enter');
   renderCount();
 }
@@ -368,7 +381,7 @@ function reveal(g,good){
   }
   if(w.fr)extra+=declTable(w);
   const top=good?`<div class="top-note ok">✓ Correcto, las dos formas valen</div>`:`<div class="top-note">No es <b class="g-${g}">${A[g]}</b></div>`;
-  const head=w.fr?`<div class="frame">${esc(w.fr[0])} <b class="g-${showG}">${A[showG]}</b></div><div class="wrow"><button class="spk" data-act="spk" aria-label="Escuchar"><svg viewBox="0 0 24 24"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></svg></button><div class="word ${wc(f)}">${esc(f)}${esc(w.fr[1])}</div></div>`:`<div class="artl g-${showG}">${A[showG]}</div><div class="wrow"><button class="spk" data-act="spk" aria-label="Escuchar"><svg viewBox="0 0 24 24"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></svg></button><div class="word ${wc(f)}">${esc(f)}</div></div>`;
+  const head=w.fr?`<div class="frame">${esc(w.fr[0])} <b class="g-${showG}">${A[showG]}</b></div><div class="wrow"><button class="spk ${AUD[w.w]?'real':''}" data-act="spk" aria-label="Escuchar"><svg viewBox="0 0 24 24"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></svg></button><div class="word ${wc(f)}">${esc(f)}${esc(w.fr[1])}</div></div>`:`<div class="artl g-${showG}">${A[showG]}</div><div class="wrow"><button class="spk ${AUD[w.w]?'real':''}" data-act="spk" aria-label="Escuchar"><svg viewBox="0 0 24 24"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></svg></button><div class="word ${wc(f)}">${esc(f)}</div></div>`;
   card.classList.add('rv');
   card.innerHTML=`<div class="tint" id="tint"></div>${top}${head}<div class="tr">${esc(tr(w))}</div>${w.fr?'':`<div class="info">${pl}</div>`}${extra}${segs(w.k)}<div class="tap">Toca o desliza para seguir</div>`;
   if(!good){card.classList.remove('shake');void card.offsetWidth;card.classList.add('shake')}
@@ -432,7 +445,7 @@ function next(){showCard()}
     if(g&&(fast||(g==='n'?-dy>90:Math.abs(dx)>90))){answer(g,[dx,Math.min(dy,dy*.35)])}
     else{card.classList.add('anim');card.style.transform='';pillState();const t=$('tint');if(t)t.style.opacity=0}};
   card.addEventListener('pointerup',end);card.addEventListener('pointercancel',e=>{if(!drag||e.pointerId!==id)return;drag=false;card.classList.add('anim');card.style.transform='';if(mode==='q')pillState();const tt=$('tint');if(tt)tt.style.opacity=0});
-  card.addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(!b)return;if(b.dataset.act==='spk'){e.stopPropagation();if(cur&&!cur.empty)say(mode==='reveal'?phrase(cur,cur.g):form(cur,cur.c));return}if(b.dataset.act==='lib')go('lib');if(b.dataset.act==='rev'){reviewAll=true;showCard()}});
+  card.addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(!b)return;if(b.dataset.act==='spk'){e.stopPropagation();if(cur&&!cur.empty&&!playRec(cur))say(mode==='reveal'?phrase(cur,cur.g):form(cur,cur.c));return}if(b.dataset.act==='lib')go('lib');if(b.dataset.act==='rev'){reviewAll=true;showCard()}});
   for(const p of document.querySelectorAll('.pill'))p.addEventListener('click',()=>answer(p.dataset.g));
   addEventListener('keydown',e=>{if(!$('v-play').classList.contains('on')||e.target.tagName==='INPUT')return;
     const g={ArrowLeft:'f',ArrowRight:'m',ArrowUp:'n'}[e.key];
@@ -460,21 +473,23 @@ function renderLib(){
   if(libTab==='t'){
     const ms=topicStats('mine');
     let h=`<div class="quick"><button class="chip" data-q="all">Activar todos</button><button class="chip" data-q="none">Desactivar todos</button></div>`;
-    h+=`<div class="row"><div class="main"><h3>Mis palabras</h3><div class="sub ${S.c.length&&topicOn('mine')?'on':''}">${S.c.length?`${S.c.length} propias · ${ms.n?Math.round(ms.m/ms.n*100):0}% dominado`:'Agrega las que encuentres'}</div></div><button class="chk" data-add aria-label="Agregar palabra">${PLUS}</button>${S.c.length?`<button class="chk ${topicOn('mine')?'on':''}" data-t="mine" aria-label="Activar mis palabras">${CHECK}</button>`:''}</div>`;
+    h+=`<div class="row"><button class="main open" data-open="mine" aria-label="Ver mis palabras"><h3>Mis palabras</h3><div class="sub ${S.c.length&&topicOn('mine')?'on':''}">${S.c.length?`${S.c.length} propias · ${ms.n?Math.round(ms.m/ms.n*100):0}% dominado`:'Agrega las que encuentres'}</div></button><button class="chk" data-add aria-label="Agregar palabra">${PLUS}</button>${S.c.length?`<button class="chk ${topicOn('mine')?'on':''}" data-t="mine" aria-label="Activar mis palabras">${CHECK}</button>`:''}</div>`;
     if(addOpen)h+=addForm();
     for(const t of TOPICS){const on=topicOn(t.k),s=topicStats(t.k),pct=s.n?Math.round(s.m/s.n*100):0;
-      h+=`<div class="row"><div class="main"><h3>${esc(S.set.lang==='en'?t.en:t.es)}</h3><div class="sub ${on?'on':''}">${t.n} palabras${on||s.m?` · ${pct}% dominado`:''}</div>${s.m?`<div class="mbar"><i style="width:${pct}%"></i></div>`:''}</div><button class="chk ${on?'on':''}" data-t="${t.k}" aria-label="Activar ${esc(t.es)}" aria-pressed="${on}">${CHECK}</button></div>`}
+      h+=`<div class="row"><button class="main open" data-open="${t.k}" aria-label="Ver palabras de ${esc(t.es)}"><h3>${esc(S.set.lang==='en'?t.en:t.es)}</h3><div class="sub ${on?'on':''}">${t.n} palabras${on||s.m?` · ${pct}% dominado`:''}</div>${s.m?`<div class="mbar"><i style="width:${pct}%"></i></div>`:''}</button><button class="chk ${on?'on':''}" data-t="${t.k}" aria-label="Activar ${esc(t.es)}" aria-pressed="${on}">${CHECK}</button></div>`}
     body.innerHTML=h;
     if(addOpen){const i=$('fW');if(i&&!i.value)i.focus({preventScroll:true})}
   }else{
     const fl=[['act','Activas'],['mas','Dominadas'],['hard','Difíciles'],['all','Todas']];
     const q=query.trim().toLowerCase();
     let ws=nouns();
-    if(!q){if(filt==='act')ws=ws.filter(w=>topicOn(w.t));if(filt==='mas')ws=ws.filter(w=>topicOn(w.t)&&isM(w.k));if(filt==='hard')ws=ws.filter(w=>st(w.k)[1]>=2).sort((a,b)=>st(b.k)[1]-st(a.k)[1])}
+    const tf=filt.startsWith('t:')?filt.slice(2):null;
+    if(!q){if(tf)ws=ws.filter(w=>w.t===tf);if(filt==='act')ws=ws.filter(w=>topicOn(w.t));if(filt==='mas')ws=ws.filter(w=>topicOn(w.t)&&isM(w.k));if(filt==='hard')ws=ws.filter(w=>st(w.k)[1]>=2).sort((a,b)=>st(b.k)[1]-st(a.k)[1])}
     else ws=ws.filter(w=>w.w.toLowerCase().includes(q)||w.es.toLowerCase().includes(q)||w.en.toLowerCase().includes(q));
     if(filt!=='hard'||q)ws=ws.slice().sort((a,b)=>a.w.localeCompare(b.w,'de'));
     let h=`<div class="search"><input id="q" type="search" placeholder="Buscar en alemán, español o inglés" value="${esc(query)}" autocomplete="off"></div>`;
-    if(!q)h+=`<div class="quick">${fl.map(([k,l])=>`<button class="chip ${filt===k?'on':''}" data-f="${k}">${l}</button>`).join('')}</div>`;
+    if(!q&&tf){const tp=tf==='mine'?{es:'Mis palabras',en:'My words'}:TOPICS.find(x=>x.k===tf);h+=`<div class="quick"><button class="chip on" data-f="act" aria-label="Quitar filtro">${esc(S.set.lang==='en'?tp.en:tp.es)} ✕</button>${topicOn(tf)?'':`<button class="chip" data-t="${tf}">Activar este tema</button>`}</div>`}
+    else if(!q)h+=`<div class="quick">${fl.map(([k,l])=>`<button class="chip ${filt===k?'on':''}" data-f="${k}">${l}</button>`).join('')}</div>`;
     if(!ws.length)h+=`<p style="color:var(--mut);text-align:center;margin-top:30px">${q?'Nada con esa búsqueda.':filt==='hard'?'Aún no hay palabras difíciles. Aparecen aquí las que fallas dos veces o más.':filt==='mas'?'Todavía no dominas ninguna.':'No hay palabras en los temas activos.'}</p>`;
     h+=ws.slice(0,limit).map(w=>{const on=!S.x[w.k];const s=st(w.k);
       return `<div class="nrow"><div class="main"><h3><span class="g-${w.g}">${cap(ART[w.g])}</span> ${esc(w.w)}</h3><div class="sub">${esc(tr(w))} · ${w.pl?'pl. '+esc(w.pl):'normalmente sin plural'}${s[1]?` · ${s[1]} ${s[1]===1?'fallo':'fallos'}`:''}</div>${segs(w.k)}</div>${w.t==='mine'?`<button class="del" data-del="${esc(w.w)}" aria-label="Borrar ${esc(w.w)}">${X}</button>`:''}<button class="chk ${on?'on':''}" data-x="${esc(w.k)}" aria-label="Incluir ${esc(w.w)}" aria-pressed="${on}">${CHECK}</button></div>`}).join('');
@@ -493,6 +508,7 @@ $('libBody').addEventListener('click',e=>{
   if(b.hasAttribute('data-add')){addOpen=!addOpen;renderLib();return}
   if(b.hasAttribute('data-cancel')){addOpen=false;renderLib();return}
   if(b.dataset.g3){addG=b.dataset.g3;for(const x of document.querySelectorAll('[data-g3]'))x.classList.toggle('on',x.dataset.g3===addG);return}
+  if(b.dataset.open){filt='t:'+b.dataset.open;libTab='w';query='';limit=1000;renderLib();$('libBody').scrollTop=0;return}
   if(b.dataset.f){filt=b.dataset.f;limit=150;renderLib();return}
   if(b.dataset.x){const k=b.dataset.x;if(S.x[k])delete S.x[k];else S.x[k]=1;save();renderLib();return}
   if(b.dataset.del){const w=b.dataset.del;S.c=S.c.filter(c=>c[1]!==w);delete S.p['~'+w];delete S.x['~'+w];save();renderLib();return}
@@ -524,6 +540,7 @@ function renderSet(){
    <div class="set line"><div class="lbl">Pronunciar al responder</div><button class="tgl ${S.set.autoSpeak?'on':''}" data-tg="autoSpeak" role="switch" aria-checked="${!!S.set.autoSpeak}" aria-label="Pronunciar al responder"></button></div>
    <div class="set line"><div class="lbl">Efectos de sonido</div><button class="tgl ${S.set.sfx?'on':''}" data-tg="sfx" role="switch" aria-checked="${!!S.set.sfx}" aria-label="Efectos de sonido"></button></div>
    <div class="set"><div class="lbl">Voz <button class="btn sec" id="tryV" style="min-height:36px;padding:6px 14px">Probar</button></div>${!hasTTS?'<p>Este navegador no puede leer en voz alta.</p>':`<div class="vlist"><button class="vopt ${!S.set.voice?'on':''}" data-voice=""><b>Del sistema</b><span>La que elijas en Ajustes del iPhone, si Safari la respeta</span></button>${VOICES.map(v=>`<button class="vopt ${S.set.voice&&(S.set.voice===v.voiceURI)?'on':''}" data-voice="${esc(v.voiceURI)}"><b>${esc(v.name)}</b><span>${esc(v.lang)}${v.localService===false?' · en línea':''}</span></button>`).join('')}</div>${VOICES.length?'':'<p>No aparece ninguna voz en alemán en este navegador.</p>'}`}</div>
+   ${Object.keys(AUD).length?`<div class="set"><div class="lbl">Grabaciones reales <span>${Object.keys(AUD).length} palabras</span></div><p>Cuando la bocina está resaltada, suena una persona real en lugar de la voz sintética. Las grabaciones vienen de Wikimedia Commons.</p><details class="cred"><summary>Créditos y licencias</summary><div>${Object.entries(AUD).sort((a,b)=>a[0].localeCompare(b[0],'de')).map(([w,a])=>`<p><b>${esc(w)}</b> · ${esc(a.a||'autor desconocido')} · ${esc(a.l||'')} ${a.s&&/^https:\/\//.test(a.s)?`· <a href="${esc(a.s)}" target="_blank" rel="noopener">archivo</a>`:''}</p>`).join('')}</div></details></div>`:''}
    <div class="set"><p>Toca la bocina junto a la palabra para escucharla. Si activas “Pronunciar al responder”, también la dice sola después de cada respuesta. Si el iPhone está en silencio, puede que no suene. Las voces "mejoradas" o "premium" que descargas en Ajustes → Accesibilidad → Contenido leído → Voces aparecen en esta lista solo si Safari las deja usar; si no salen aquí, la página no tiene acceso a ellas.</p></div>
   </div>
   <div class="grp">Casos</div><div class="box">
