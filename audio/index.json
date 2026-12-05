@@ -1,9 +1,441 @@
 {
+"Abend": {
+"a": "Arnim Faryn",
+"f": "abend.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Abend.ogg"
+},
+"Abendessen": {
+"a": "Arnim Faryn",
+"f": "abendessen.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Abendessen.ogg"
+},
+"Abfahrt": {
+"a": "Arnim Faryn",
+"f": "abfahrt.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Abfahrt.ogg"
+},
+"Abflug": {
+"a": "Jeuwre",
+"f": "abflug.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Abflug.ogg"
+},
+"Abschluss": {
+"a": "Jeuwre",
+"f": "abschluss.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Abschluss.ogg"
+},
+"Abteilung": {
+"a": "No machine-readable author provided. Zylinder~commonswiki assumed (based on copyright claims).",
+"f": "abteilung.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Abteilung.ogg"
+},
+"Adler": {
+"a": "Jeuwre",
+"f": "adler.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Adler.ogg"
+},
+"Adresse": {
+"a": "Jeuwre",
+"f": "adresse.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Adresse.ogg"
+},
+"Affe": {
+"a": "Kampy",
+"f": "affe.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Affe.ogg"
+},
+"Akku": {
+"a": "Jeuwre",
+"f": "akku.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Akku.ogg"
+},
+"Akte": {
+"a": "Jeuwre",
+"f": "akte.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Akte.ogg"
+},
+"Allergie": {
+"a": "Jeuwre",
+"f": "allergie.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Allergie.ogg"
+},
+"Alter": {
+"a": "Jeuwre",
+"f": "alter.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Alter.ogg"
+},
+"Ameise": {
+"a": "Ralf Lotys (Sicherlich)",
+"f": "ameise.mp3",
+"l": "CC BY 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Ameise.ogg"
+},
+"Ampel": {
+"a": "Jeuwre",
+"f": "ampel.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Ampel.ogg"
+},
+"Ananas": {
+"a": "Jeuwre",
+"f": "ananas.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Ananas.ogg"
+},
+"Anfang": {
+"a": "Jeuwre",
+"f": "anfang.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Anfang.ogg"
+},
+"Angebot": {
+"a": "Jeuwre",
+"f": "angebot.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Angebot.ogg"
+},
+"Angst": {
+"a": "Kampy",
+"f": "angst.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Angst.ogg"
+},
+"Ankunft": {
+"a": "Jeuwre",
+"f": "ankunft.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Ankunft.ogg"
+},
+"Anschluss": {
+"a": "Manecke",
+"f": "anschluss.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Anschluss.ogg"
+},
+"Antwort": {
+"a": "Kampy",
+"f": "antwort.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Antwort.ogg"
+},
+"Anzug": {
+"a": "Jeuwre",
+"f": "anzug.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Anzug.ogg"
+},
+"Apfel": {
+"a": "Kampy",
+"f": "apfel.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Apfel.ogg"
+},
+"Apotheke": {
+"a": "Jeuwre",
+"f": "apotheke.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Apotheke.ogg"
+},
+"App": {
+"a": "Lars Engelmann",
+"f": "app.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-App.ogg"
+},
+"Arbeit": {
+"a": "Kampy",
+"f": "arbeit.mp3",
+"l": "CC BY 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Arbeit.ogg"
+},
+"Arm": {
+"a": "Speaker: Sebastian Wallroth Recorder: Sebastian Wallroth",
+"f": "arm.mp3",
+"l": "CC0",
+"s": "https://commons.wikimedia.org/wiki/File:LL-Q188_(deu)-Sebastian_Wallroth-Arm.wav"
+},
+"Arzt": {
+"a": "Kampy",
+"f": "arzt.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Arzt.ogg"
+},
+"Aufgabe": {
+"a": "Jeuwre",
+"f": "aufgabe.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Aufgabe.ogg"
+},
+"Aufzug": {
+"a": "Jeuwre",
+"f": "aufzug.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Aufzug.ogg"
+},
+"Auge": {
+"a": "Edward Montgomery Harrington",
+"f": "auge.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Auge.ogg"
+},
+"Augenblick": {
+"a": "Jeuwre",
+"f": "augenblick.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Augenblick.ogg"
+},
+"August": {
+"a": "Dinock90",
+"f": "august.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-August(Monat).ogg"
+},
+"Ausbildung": {
+"a": "Jeuwre",
+"f": "ausbildung.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Ausbildung.ogg"
+},
+"Ausflug": {
+"a": "Jeuwre",
+"f": "ausflug.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Ausflug.ogg"
+},
+"Ausstellung": {
+"a": "Jeuwre",
+"f": "ausstellung.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Ausstellung.ogg"
+},
+"Auto": {
+"a": "Kampy",
+"f": "auto.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Auto.ogg"
+},
+"Autobahn": {
+"a": "",
+"f": "autobahn.mp3",
+"l": "Public domain",
+"s": "https://commons.wikimedia.org/wiki/File:De-Autobahn.ogg"
+},
+"Baby": {
+"a": "Jeuwre",
+"f": "baby.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Baby.ogg"
+},
+"Bad": {
+"a": "Jeuwre",
+"f": "bad.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Bad.ogg"
+},
+"Badeanzug": {
+"a": "Jeuwre",
+"f": "badeanzug.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Badeanzug.ogg"
+},
+"Badehose": {
+"a": "Jeuwre",
+"f": "badehose.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Badehose.ogg"
+},
+"Badewanne": {
+"a": "Jeuwre",
+"f": "badewanne.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Badewanne.ogg"
+},
+"Bahnhof": {
+"a": "T.Voekler",
+"f": "bahnhof.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Bahnhof.ogg"
+},
+"Balkon": {
+"a": "Jeuwre",
+"f": "balkon.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Balkon.ogg"
+},
+"Ball": {
+"a": "Pill",
+"f": "ball.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Ball.ogg"
+},
+"Banane": {
+"a": "Kampy",
+"f": "banane.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Banane.ogg"
+},
+"Bank": {
+"a": "No machine-readable author provided. Cyrotux assumed (based on copyright claims).",
+"f": "bank.mp3",
+"l": "CC BY-SA 2.5",
+"s": "https://commons.wikimedia.org/wiki/File:De-Bank.ogg"
+},
+"Bar": {
+"a": "Jeuwre",
+"f": "bar.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Bar.ogg"
+},
+"Bargeld": {
+"a": "Kampy",
+"f": "bargeld.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Bargeld.ogg"
+},
 "Batterie": {
 "a": "Bleibein",
 "f": "batterie.mp3",
 "l": "CC BY-SA 4.0",
 "s": "https://commons.wikimedia.org/wiki/File:De-Batterie.ogg"
+},
+"Bauch": {
+"a": "StMH",
+"f": "bauch.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Bauch.ogg"
+},
+"Baum": {
+"a": "joni",
+"f": "baum.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Baum.ogg"
+},
+"Becher": {
+"a": "Jeuwre",
+"f": "becher.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Becher.ogg"
+},
+"Bein": {
+"a": "joni",
+"f": "bein.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Bein.ogg"
+},
+"Beispiel": {
+"a": "Dinock90",
+"f": "beispiel.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Beispiel.ogg"
+},
+"Benutzer": {
+"a": "joni",
+"f": "benutzer.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Benutzer.ogg"
+},
+"Berg": {
+"a": "Hans-Joachim Fröde; alias Acf; native speaker",
+"f": "berg.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Berg.ogg"
+},
+"Beruf": {
+"a": "Jeuwre",
+"f": "beruf.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Beruf.ogg"
+},
+"Besprechung": {
+"a": "Jeuwre",
+"f": "besprechung.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Besprechung.ogg"
+},
+"Besteck": {
+"a": "Jeuwre",
+"f": "besteck.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Besteck.ogg"
+},
+"Bestellung": {
+"a": "Jeuwre",
+"f": "bestellung.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Bestellung.ogg"
+},
+"Bett": {
+"a": "Kampy",
+"f": "bett.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Bett.ogg"
+},
+"Bewerbung": {
+"a": "Jeuwre",
+"f": "bewerbung.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Bewerbung.ogg"
+},
+"Beziehung": {
+"a": "Jeuwre",
+"f": "beziehung.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Beziehung.ogg"
+},
+"Bibliothek": {
+"a": "Fojhtirf",
+"f": "bibliothek.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Bibliothek.ogg"
+},
+"Biene": {
+"a": "Jeuwre",
+"f": "biene.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Biene.ogg"
+},
+"Bier": {
+"a": "",
+"f": "bier.mp3",
+"l": "Public domain",
+"s": "https://commons.wikimedia.org/wiki/File:De-Bier.ogg"
+},
+"Bild": {
+"a": "T.Voekler",
+"f": "bild.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Bild.ogg"
+},
+"Bildschirm": {
+"a": "Jeuwre",
+"f": "bildschirm.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Bildschirm.ogg"
+},
+"Bildung": {
+"a": "Jeuwre",
+"f": "bildung.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Bildung.ogg"
+},
+"Birne": {
+"a": "Jeuwre",
+"f": "birne.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Birne.ogg"
 },
 "Blatt": {
 "a": "Kampy",
@@ -11,11 +443,821 @@
 "l": "CC BY-SA 3.0",
 "s": "https://commons.wikimedia.org/wiki/File:De-Blatt.ogg"
 },
+"Bleistift": {
+"a": "Kampy",
+"f": "bleistift.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Bleistift.ogg"
+},
+"Blitz": {
+"a": "Hans-Joachim Fröde; alias Acf; native speaker",
+"f": "blitz.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Blitz.ogg"
+},
+"Blume": {
+"a": "T.Voekler",
+"f": "blume.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Blume.ogg"
+},
+"Bluse": {
+"a": "Jeuwre",
+"f": "bluse.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Bluse.ogg"
+},
+"Blut": {
+"a": "Kampy",
+"f": "blut.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Blut.ogg"
+},
+"Boden": {
+"a": "Jeuwre",
+"f": "boden.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Boden.ogg"
+},
+"Bohne": {
+"a": "Jeuwre",
+"f": "bohne.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Bohne.ogg"
+},
+"Boot": {
+"a": "Jeuwre",
+"f": "boot.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Boot.ogg"
+},
+"Brille": {
+"a": "Jeuwre",
+"f": "brille.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Brille.ogg"
+},
 "Brot": {
 "a": "Kampy",
 "f": "brot.mp3",
 "l": "CC BY-SA 3.0",
 "s": "https://commons.wikimedia.org/wiki/File:De-Brot.ogg"
+},
+"Bruder": {
+"a": "joni",
+"f": "bruder.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Bruder.ogg"
+},
+"Brunnen": {
+"a": "Jeuwre",
+"f": "brunnen.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Brunnen.ogg"
+},
+"Brust": {
+"a": "Kampy",
+"f": "brust.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Brust.ogg"
+},
+"Brötchen": {
+"a": "Jeuwre",
+"f": "broetchen.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Br%C3%B6tchen.ogg"
+},
+"Brücke": {
+"a": "Kampy",
+"f": "bruecke.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Br%C3%BCcke.ogg"
+},
+"Buch": {
+"a": "User:Tosca",
+"f": "buch.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Buch.ogg"
+},
+"Buchhandlung": {
+"a": "Jeuwre",
+"f": "buchhandlung.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Buchhandlung.ogg"
+},
+"Bus": {
+"a": "Kampy",
+"f": "bus.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Bus.ogg"
+},
+"Butter": {
+"a": "Jeuwre",
+"f": "butter.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Butter.ogg"
+},
+"Bäckerei": {
+"a": "Jeuwre",
+"f": "baeckerei.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-B%C3%A4ckerei.ogg"
+},
+"Bär": {
+"a": "Sicherlich",
+"f": "baer.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-B%C3%A4r.ogg"
+},
+"Bürgersteig": {
+"a": "Jeuwre",
+"f": "buergersteig.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-B%C3%BCrgersteig.ogg"
+},
+"Büro": {
+"a": "Kampy",
+"f": "buero.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-B%C3%BCro.ogg"
+},
+"Café": {
+"a": "Jeuwre",
+"f": "caf.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Caf%C3%A9.ogg"
+},
+"Cent": {
+"a": "Jeuwre",
+"f": "cent.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Cent.ogg"
+},
+"Chef": {
+"a": "Jeuwre",
+"f": "chef.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Chef.ogg"
+},
+"Chefin": {
+"a": "Jeuwre",
+"f": "chefin.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Chefin.ogg"
+},
+"Chip": {
+"a": "Jeuwre",
+"f": "chip.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Chip.ogg"
+},
+"Cola": {
+"a": "Jeuwre",
+"f": "cola.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Cola.ogg"
+},
+"Computer": {
+"a": "joni",
+"f": "computer.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Computer.ogg"
+},
+"Cousin": {
+"a": "Hedwig von Ebbel",
+"f": "cousin.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Cousin.ogg"
+},
+"Cousine": {
+"a": "Kampy",
+"f": "cousine.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Cousine.ogg"
+},
+"Dach": {
+"a": "Sicherlich",
+"f": "dach.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Dach.ogg"
+},
+"Datei": {
+"a": "joni",
+"f": "datei.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Datei.ogg"
+},
+"Datum": {
+"a": "Kampy",
+"f": "datum.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Datum.ogg"
+},
+"Daumen": {
+"a": "Jeuwre",
+"f": "daumen.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Daumen.ogg"
+},
+"Decke": {
+"a": "Jeuwre",
+"f": "decke.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Decke.ogg"
+},
+"Delfin": {
+"a": "Jeuwre",
+"f": "delfin.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Delfin.ogg"
+},
+"Dezember": {
+"a": "joni",
+"f": "dezember.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Dezember.ogg"
+},
+"Dienstag": {
+"a": "Jeuwre",
+"f": "dienstag.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Dienstag.ogg"
+},
+"Dokument": {
+"a": "Jeuwre",
+"f": "dokument.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Dokument.ogg"
+},
+"Dom": {
+"a": "T.Voekler",
+"f": "dom.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Dom.ogg"
+},
+"Donner": {
+"a": "Hans-Joachim Fröde; alias Acf; native speaker",
+"f": "donner.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Donner.ogg"
+},
+"Donnerstag": {
+"a": "Erkan Yilmaz",
+"f": "donnerstag.mp3",
+"l": "GFDL",
+"s": "https://commons.wikimedia.org/wiki/File:De-Donnerstag.ogg"
+},
+"Doppelzimmer": {
+"a": "Jeuwre",
+"f": "doppelzimmer.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Doppelzimmer.ogg"
+},
+"Dorf": {
+"a": "T.Voekler",
+"f": "dorf.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Dorf.ogg"
+},
+"Dose": {
+"a": "Jeuwre",
+"f": "dose.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Dose.ogg"
+},
+"Drucker": {
+"a": "Jeuwre",
+"f": "drucker.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Drucker.ogg"
+},
+"Durst": {
+"a": "Kampy",
+"f": "durst.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Durst.ogg"
+},
+"Dusche": {
+"a": "Jeuwre",
+"f": "dusche.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Dusche.ogg"
+},
+"E-Mail": {
+"a": "Jeuwre",
+"f": "e-mail.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-E-Mail.oga"
+},
+"Ecke": {
+"a": "Jeuwre",
+"f": "ecke.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Ecke.ogg"
+},
+"Ehe": {
+"a": "Jeuwre",
+"f": "ehe.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Ehe.ogg"
+},
+"Ehefrau": {
+"a": "User:Tosca",
+"f": "ehefrau.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Ehefrau.ogg"
+},
+"Ehemann": {
+"a": "User:Tosca",
+"f": "ehemann.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Ehemann.ogg"
+},
+"Ei": {
+"a": "User:Tosca",
+"f": "ei.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Ei.ogg"
+},
+"Eichhörnchen": {
+"a": "No machine-readable author provided. Eichhornleib assumed (based on copyright claims).",
+"f": "eichhoernchen.mp3",
+"l": "Public domain",
+"s": "https://commons.wikimedia.org/wiki/File:De-Eichh%C3%B6rnchen.ogg"
+},
+"Einkauf": {
+"a": "Jeuwre",
+"f": "einkauf.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Einkauf.ogg"
+},
+"Einkaufswagen": {
+"a": "Jeuwre",
+"f": "einkaufswagen.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Einkaufswagen.ogg"
+},
+"Einzelzimmer": {
+"a": "Jeuwre",
+"f": "einzelzimmer.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Einzelzimmer.ogg"
+},
+"Eis": {
+"a": "Jeuwre",
+"f": "eis.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Eis.ogg"
+},
+"Elefant": {
+"a": "Kampy",
+"f": "elefant.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Elefant.ogg"
+},
+"Ellbogen": {
+"a": "Jeuwre",
+"f": "ellbogen.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Ellbogen.ogg"
+},
+"Ende": {
+"a": "Sicherlich",
+"f": "ende.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Ende.ogg"
+},
+"Enkel": {
+"a": "User:Tosca",
+"f": "enkel.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Enkel.ogg"
+},
+"Enkelin": {
+"a": "Jeuwre",
+"f": "enkelin.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Enkelin.ogg"
+},
+"Ente": {
+"a": "Jeuwre",
+"f": "ente.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Ente.ogg"
+},
+"Entscheidung": {
+"a": "Jeuwre",
+"f": "entscheidung.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Entscheidung.ogg"
+},
+"Erdbeere": {
+"a": "Jeuwre",
+"f": "erdbeere.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Erdbeere.ogg"
+},
+"Erde": {
+"a": "Jeuwre",
+"f": "erde.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Erde3.ogg"
+},
+"Erfahrung": {
+"a": "Jeuwre",
+"f": "erfahrung.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Erfahrung.ogg"
+},
+"Erfolg": {
+"a": "Jeuwre",
+"f": "erfolg.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Erfolg.ogg"
+},
+"Ergebnis": {
+"a": "Jeuwre",
+"f": "ergebnis.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Ergebnis.ogg"
+},
+"Erinnerung": {
+"a": "Jeuwre",
+"f": "erinnerung.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Erinnerung.ogg"
+},
+"Erkältung": {
+"a": "Jeuwre",
+"f": "erkaeltung.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Erk%C3%A4ltung.ogg"
+},
+"Essig": {
+"a": "Jeuwre",
+"f": "essig.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Essig.ogg"
+},
+"Eule": {
+"a": "Holunder Gabriel",
+"f": "eule.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Eule.ogg"
+},
+"Euro": {
+"a": "Jeuwre",
+"f": "euro.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Euro.ogg"
+},
+"Fach": {
+"a": "Jeuwre",
+"f": "fach.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Fach.ogg"
+},
+"Fahrkarte": {
+"a": "Jeuwre",
+"f": "fahrkarte.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Fahrkarte.ogg"
+},
+"Fahrplan": {
+"a": "Jeuwre",
+"f": "fahrplan.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Fahrplan.ogg"
+},
+"Fahrrad": {
+"a": "Kampy",
+"f": "fahrrad.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Fahrrad.ogg"
+},
+"Familie": {
+"a": "T.Voekler",
+"f": "familie.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Familie.ogg"
+},
+"Farbe": {
+"a": "Jeuwre",
+"f": "farbe.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Farbe.ogg"
+},
+"Fehler": {
+"a": "Jeuwre",
+"f": "fehler.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Fehler.ogg"
+},
+"Feierabend": {
+"a": "Jeuwre",
+"f": "feierabend.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Feierabend.ogg"
+},
+"Feiertag": {
+"a": "Jeuwre",
+"f": "feiertag.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Feiertag.ogg"
+},
+"Fell": {
+"a": "Jeuwre",
+"f": "fell.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Fell.ogg"
+},
+"Fenster": {
+"a": "StMH",
+"f": "fenster.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Fenster.ogg"
+},
+"Fernseher": {
+"a": "Kampy",
+"f": "fernseher.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Fernseher.ogg"
+},
+"Fest": {
+"a": "Jeuwre",
+"f": "fest.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Fest.ogg"
+},
+"Festplatte": {
+"a": "Jeuwre",
+"f": "festplatte.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Festplatte.ogg"
+},
+"Feuer": {
+"a": "Pill",
+"f": "feuer.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Feuer.ogg"
+},
+"Feuerwehr": {
+"a": "Jeuwre",
+"f": "feuerwehr.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Feuerwehr.ogg"
+},
+"Fieber": {
+"a": "Jeuwre",
+"f": "fieber.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Fieber.ogg"
+},
+"Film": {
+"a": "Kampy",
+"f": "film.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Film.ogg"
+},
+"Finger": {
+"a": "Kampy",
+"f": "finger.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Finger.ogg"
+},
+"Firma": {
+"a": "Jeuwre",
+"f": "firma.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Firma.ogg"
+},
+"Fisch": {
+"a": "Kampy",
+"f": "fisch.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Fisch.ogg"
+},
+"Fitnessstudio": {
+"a": "Jeuwre",
+"f": "fitnessstudio.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Fitnessstudio.ogg"
+},
+"Flasche": {
+"a": "Jeuwre",
+"f": "flasche.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Flasche.ogg"
+},
+"Fleisch": {
+"a": "Kampy",
+"f": "fleisch.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Fleisch.ogg"
+},
+"Fliege": {
+"a": "Jeuwre",
+"f": "fliege.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Fliege.ogg"
+},
+"Flug": {
+"a": "Jeuwre",
+"f": "flug.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Flug.ogg"
+},
+"Flughafen": {
+"a": "Kampy",
+"f": "flughafen.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Flughafen.ogg"
+},
+"Flugzeug": {
+"a": "Kampy",
+"f": "flugzeug.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Flugzeug.ogg"
+},
+"Flur": {
+"a": "Jeuwre",
+"f": "flur.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Flur.ogg"
+},
+"Fluss": {
+"a": "Kampy",
+"f": "fluss.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Fluss.ogg"
+},
+"Flügel": {
+"a": "Jeuwre",
+"f": "fluegel.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Fl%C3%BCgel.ogg"
+},
+"Foto": {
+"a": "Jeuwre",
+"f": "foto.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Foto2.ogg"
+},
+"Frage": {
+"a": "Jeuwre",
+"f": "frage.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Frage.ogg"
+},
+"Frau": {
+"a": "joni",
+"f": "frau.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Frau.ogg"
+},
+"Freiheit": {
+"a": "Jeuwre",
+"f": "freiheit.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Freiheit.ogg"
+},
+"Freitag": {
+"a": "Jeuwre",
+"f": "freitag.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Freitag.ogg"
+},
+"Freizeit": {
+"a": "Jeuwre",
+"f": "freizeit.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Freizeit.ogg"
+},
+"Freude": {
+"a": "Kampy",
+"f": "freude.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Freude.ogg"
+},
+"Freund": {
+"a": "Jeuwre",
+"f": "freund.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Freund.ogg"
+},
+"Freundin": {
+"a": "Jeuwre",
+"f": "freundin.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Freundin.ogg"
+},
+"Freundschaft": {
+"a": "Jeuwre",
+"f": "freundschaft.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Freundschaft.ogg"
+},
+"Frieden": {
+"a": "Lars Engelmann",
+"f": "frieden.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Frieden.ogg"
+},
+"Friseur": {
+"a": "Jeuwre",
+"f": "friseur.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Friseur.ogg"
+},
+"Frist": {
+"a": "Jeuwre",
+"f": "frist.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Frist.ogg"
+},
+"Frosch": {
+"a": "Kampy",
+"f": "frosch.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Frosch.ogg"
+},
+"Frühling": {
+"a": "T.Voekler",
+"f": "fruehling.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Fr%C3%BChling.ogg"
+},
+"Frühstück": {
+"a": "Kampy",
+"f": "fruehstueck.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Fr%C3%BChst%C3%BCck.ogg"
+},
+"Fuchs": {
+"a": "Kampy",
+"f": "fuchs.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Fuchs.ogg"
+},
+"Fuß": {
+"a": "Kampy",
+"f": "fuss.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Fu%C3%9F.ogg"
+},
+"Fußball": {
+"a": "Kampy",
+"f": "fussball.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Fu%C3%9Fball.ogg"
+},
+"Fußgängerzone": {
+"a": "Jeuwre",
+"f": "fussgaengerzone.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Fu%C3%9Fg%C3%A4ngerzone.ogg"
+},
+"Führerschein": {
+"a": "Jeuwre",
+"f": "fuehrerschein.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-F%C3%BChrerschein.ogg"
+},
+"Gabel": {
+"a": "Kampy",
+"f": "gabel.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Gabel.ogg"
+},
+"Garantie": {
+"a": "Jeuwre",
+"f": "garantie.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Garantie.ogg"
+},
+"Garten": {
+"a": "Jeuwre",
+"f": "garten.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Garten.ogg"
+},
+"Gast": {
+"a": "Kampy",
+"f": "gast.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Gast.ogg"
+},
+"Geburt": {
+"a": "Jeuwre",
+"f": "geburt.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Geburt.ogg"
+},
+"Geburtstag": {
+"a": "Jeuwre",
+"f": "geburtstag.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Geburtstag2.ogg"
 },
 "Gebäude": {
 "a": "Jeuwre",
@@ -23,11 +1265,467 @@
 "l": "CC BY-SA 4.0",
 "s": "https://commons.wikimedia.org/wiki/File:De-Geb%C3%A4ude.ogg"
 },
+"Gedicht": {
+"a": "Jeuwre",
+"f": "gedicht.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Gedicht.ogg"
+},
+"Geduld": {
+"a": "Jeuwre",
+"f": "geduld.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Geduld.ogg"
+},
+"Gefahr": {
+"a": "Jeuwre",
+"f": "gefahr.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Gefahr.oga"
+},
+"Gefühl": {
+"a": "Kampy",
+"f": "gefuehl.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Gef%C3%BChl.ogg"
+},
+"Gegenwart": {
+"a": "Kampy",
+"f": "gegenwart.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Gegenwart.ogg"
+},
+"Gehalt": {
+"a": "Kampy",
+"f": "gehalt.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Gehalt.ogg"
+},
+"Geheimnis": {
+"a": "Jeuwre",
+"f": "geheimnis.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Geheimnis.ogg"
+},
+"Gehirn": {
+"a": "Kampy",
+"f": "gehirn.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Gehirn.ogg"
+},
+"Geld": {
+"a": "Kampy",
+"f": "geld.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Geld.ogg"
+},
+"Geldautomat": {
+"a": "Jeuwre",
+"f": "geldautomat.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Geldautomat.ogg"
+},
+"Geldbörse": {
+"a": "Jeuwre",
+"f": "geldboerse.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Geldb%C3%B6rse.ogg"
+},
+"Gemüse": {
+"a": "Kampy",
+"f": "gemuese.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Gem%C3%BCse.ogg"
+},
+"Gepäck": {
+"a": "Jeuwre",
+"f": "gepaeck.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Gep%C3%A4ck.ogg"
+},
+"Gerät": {
+"a": "Jeuwre",
+"f": "geraet.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Ger%C3%A4t.ogg"
+},
+"Geschichte": {
+"a": "joni",
+"f": "geschichte.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Geschichte.ogg"
+},
+"Geschmack": {
+"a": "Jeuwre",
+"f": "geschmack.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Geschmack.ogg"
+},
+"Geschäft": {
+"a": "Kampy",
+"f": "geschaeft.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Gesch%C3%A4ft.ogg"
+},
+"Gesicht": {
+"a": "Kampy",
+"f": "gesicht.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Gesicht.ogg"
+},
+"Gesundheit": {
+"a": "Kampy",
+"f": "gesundheit.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Gesundheit.ogg"
+},
+"Getränk": {
+"a": "Jeuwre",
+"f": "getraenk.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Getr%C3%A4nk.ogg"
+},
+"Gewitter": {
+"a": "Jeuwre",
+"f": "gewitter.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Gewitter.ogg"
+},
+"Gewohnheit": {
+"a": "Jeuwre",
+"f": "gewohnheit.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Gewohnheit.ogg"
+},
+"Giraffe": {
+"a": "Jeuwre",
+"f": "giraffe.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Giraffe.ogg"
+},
+"Gitarre": {
+"a": "Jeuwre",
+"f": "gitarre.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Gitarre.ogg"
+},
+"Glas": {
+"a": "Kampy",
+"f": "glas.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Glas.ogg"
+},
+"Gleis": {
+"a": "Jeuwre",
+"f": "gleis.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Gleis.ogg"
+},
+"Glück": {
+"a": "Kampy",
+"f": "glueck.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Gl%C3%BCck.ogg"
+},
+"Grammatik": {
+"a": "MiER",
+"f": "grammatik.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Grammatik.ogg"
+},
+"Gras": {
+"a": "Jeuwre",
+"f": "gras.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Gras.ogg"
+},
+"Grenze": {
+"a": "Jeuwre",
+"f": "grenze.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Grenze.ogg"
+},
+"Grippe": {
+"a": "Jeuwre",
+"f": "grippe.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Grippe.ogg"
+},
+"Großmutter": {
+"a": "Jeuwre",
+"f": "grossmutter.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Gro%C3%9Fmutter.ogg"
+},
+"Großvater": {
+"a": "Jeuwre",
+"f": "grossvater.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Gro%C3%9Fvater.ogg"
+},
+"Grund": {
+"a": "Jeuwre",
+"f": "grund.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Grund.ogg"
+},
+"Größe": {
+"a": "Jeuwre",
+"f": "groesse.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Gr%C3%B6%C3%9Fe.ogg"
+},
+"Gurke": {
+"a": "Lars Engelmann",
+"f": "gurke.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Gurke.ogg"
+},
+"Gürtel": {
+"a": "Jeuwre",
+"f": "guertel.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-G%C3%BCrtel.ogg"
+},
+"Haar": {
+"a": "Kampy",
+"f": "haar.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Haar.ogg"
+},
+"Hahn": {
+"a": "T.Voekler",
+"f": "hahn.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Hahn.ogg"
+},
+"Hai": {
+"a": "Jeuwre",
+"f": "hai.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Hai.ogg"
+},
+"Hals": {
+"a": "Kampy",
+"f": "hals.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Hals.ogg"
+},
+"Haltestelle": {
+"a": "Jeuwre",
+"f": "haltestelle.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Haltestelle.ogg"
+},
+"Hand": {
+"a": "Kampy",
+"f": "hand.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Hand.ogg"
+},
+"Handschuh": {
+"a": "Kampy",
+"f": "handschuh.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Handschuh.ogg"
+},
+"Handtuch": {
+"a": "Jeuwre",
+"f": "handtuch.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Handtuch.ogg"
+},
+"Handy": {
+"a": "Jeuwre",
+"f": "handy.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Handy.ogg"
+},
+"Hardware": {
+"a": "Jeuwre",
+"f": "hardware.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Hardware.ogg"
+},
+"Hase": {
+"a": "Jeuwre",
+"f": "hase.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Hase.ogg"
+},
+"Hauptspeise": {
+"a": "Jeuwre",
+"f": "hauptspeise.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Hauptspeise.ogg"
+},
+"Haus": {
+"a": "Kampy",
+"f": "haus.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Haus.ogg"
+},
+"Hausaufgabe": {
+"a": "Jeuwre",
+"f": "hausaufgabe.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Hausaufgabe.ogg"
+},
+"Haut": {
+"a": "Kampy",
+"f": "haut.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Haut.ogg"
+},
+"Heft": {
+"a": "Kampy",
+"f": "heft.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Heft.ogg"
+},
+"Heizung": {
+"a": "Balû",
+"f": "heizung.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Heizung.ogg"
+},
+"Hemd": {
+"a": "Kampy",
+"f": "hemd.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Hemd.ogg"
+},
+"Herbst": {
+"a": "T.Voekler",
+"f": "herbst.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Herbst.ogg"
+},
+"Herd": {
+"a": "Jeuwre",
+"f": "herd.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Herd.ogg"
+},
+"Herz": {
+"a": "Kampy",
+"f": "herz.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Herz.ogg"
+},
+"Himmel": {
+"a": "Jeuwre",
+"f": "himmel.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Himmel.ogg"
+},
+"Hobby": {
+"a": "Jeuwre",
+"f": "hobby.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Hobby.ogg"
+},
+"Hochhaus": {
+"a": "Jeuwre",
+"f": "hochhaus.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Hochhaus.ogg"
+},
+"Hochzeit": {
+"a": "Jeuwre",
+"f": "hochzeit.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Hochzeit.ogg"
+},
+"Hoffnung": {
+"a": "Jeuwre",
+"f": "hoffnung.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Hoffnung.ogg"
+},
+"Honig": {
+"a": "Gbeckmann",
+"f": "honig.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Honig.ogg"
+},
+"Hose": {
+"a": "Kampy",
+"f": "hose.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Hose.ogg"
+},
+"Hotel": {
+"a": "Kampy",
+"f": "hotel.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Hotel.ogg"
+},
+"Huhn": {
+"a": "Kampy",
+"f": "huhn.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Huhn.ogg"
+},
+"Hund": {
+"a": "Kampy",
+"f": "hund.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Hund.ogg"
+},
+"Hunger": {
+"a": "Kampy",
+"f": "hunger.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Hunger.ogg"
+},
+"Husten": {
+"a": "Jeuwre",
+"f": "husten.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Husten.ogg"
+},
+"Hut": {
+"a": "Kampy",
+"f": "hut.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Hut.ogg"
+},
+"Hähnchen": {
+"a": "Fojhtirf",
+"f": "haehnchen.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-H%C3%A4hnchen.ogg"
+},
+"Hügel": {
+"a": "Kampy",
+"f": "huegel.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-H%C3%BCgel.ogg"
+},
 "Idee": {
 "a": "Jeuwre",
 "f": "idee.mp3",
 "l": "CC BY-SA 4.0",
 "s": "https://commons.wikimedia.org/wiki/File:De-Idee.ogg"
+},
+"Insekt": {
+"a": "Jeuwre",
+"f": "insekt.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Insekt.ogg"
+},
+"Insel": {
+"a": "Kampy",
+"f": "insel.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Insel.ogg"
+},
+"Internet": {
+"a": "Jeuwre",
+"f": "internet.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Internet.ogg"
 },
 "Jacke": {
 "a": "Kampy",
@@ -35,11 +1733,407 @@
 "l": "CC BY-SA 3.0",
 "s": "https://commons.wikimedia.org/wiki/File:De-Jacke.ogg"
 },
+"Jahr": {
+"a": "",
+"f": "jahr.mp3",
+"l": "Public domain",
+"s": "https://commons.wikimedia.org/wiki/File:De-Jahr.ogg"
+},
+"Jahreszeit": {
+"a": "Kampy",
+"f": "jahreszeit.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Jahreszeit.ogg"
+},
+"Jahrhundert": {
+"a": "Kampy",
+"f": "jahrhundert.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Jahrhundert.ogg"
+},
+"Jahrzehnt": {
+"a": "Kampy",
+"f": "jahrzehnt.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Jahrzehnt.ogg"
+},
+"Januar": {
+"a": "joni",
+"f": "januar.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Januar.ogg"
+},
+"Jeans": {
+"a": "Jeuwre",
+"f": "jeans.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Jeans.ogg"
+},
+"Job": {
+"a": "Dinock90",
+"f": "job.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Job.ogg"
+},
+"Joghurt": {
+"a": "Jeuwre",
+"f": "joghurt.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Joghurt.ogg"
+},
+"Jugend": {
+"a": "Jeuwre",
+"f": "jugend.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Jugend.ogg"
+},
+"Jugendherberge": {
+"a": "Jeuwre",
+"f": "jugendherberge.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Jugendherberge.ogg"
+},
+"Junge": {
+"a": "joni",
+"f": "junge.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Junge.ogg"
+},
+"Kabel": {
+"a": "Jeuwre",
+"f": "kabel.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Kabel.ogg"
+},
+"Kaffee": {
+"a": "Jeuwre",
+"f": "kaffee.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Kaffee2.ogg"
+},
+"Kaffeemaschine": {
+"a": "Jeuwre",
+"f": "kaffeemaschine.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Kaffeemaschine.ogg"
+},
+"Kalender": {
+"a": "Kampy",
+"f": "kalender.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Kalender.ogg"
+},
+"Kamel": {
+"a": "Jeuwre",
+"f": "kamel.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Kamel.ogg"
+},
+"Kamera": {
+"a": "Jeuwre",
+"f": "kamera.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Kamera.ogg"
+},
+"Kaninchen": {
+"a": "Jeuwre",
+"f": "kaninchen.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Kaninchen.ogg"
+},
+"Karotte": {
+"a": "Holunder Gabriel",
+"f": "karotte.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Karotte.ogg"
+},
+"Karte": {
+"a": "Jeuwre",
+"f": "karte.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Karte.ogg"
+},
+"Kartoffel": {
+"a": "Jeuwre",
+"f": "kartoffel.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Kartoffel.ogg"
+},
+"Kasse": {
+"a": "Jeuwre",
+"f": "kasse.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Kasse.ogg"
+},
+"Kassenbon": {
+"a": "Jeuwre",
+"f": "kassenbon.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Kassenbon2.ogg"
+},
+"Katze": {
+"a": "Kampy",
+"f": "katze.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Katze.ogg"
+},
+"Kaufhaus": {
+"a": "Jeuwre",
+"f": "kaufhaus.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Kaufhaus.ogg"
+},
+"Keks": {
+"a": "Jeuwre",
+"f": "keks.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Keks.ogg"
+},
 "Keller": {
 "a": "Jeuwre",
 "f": "keller.mp3",
 "l": "CC BY-SA 4.0",
 "s": "https://commons.wikimedia.org/wiki/File:De-Keller.ogg"
+},
+"Kellner": {
+"a": "Balû",
+"f": "kellner.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Kellner.ogg"
+},
+"Kellnerin": {
+"a": "Jeuwre",
+"f": "kellnerin.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Kellnerin.ogg"
+},
+"Kette": {
+"a": "Jeuwre",
+"f": "kette.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Kette.ogg"
+},
+"Kilo": {
+"a": "Jeuwre",
+"f": "kilo.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Kilo.ogg"
+},
+"Kind": {
+"a": "joni",
+"f": "kind.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Kind.ogg"
+},
+"Kinn": {
+"a": "Kampy",
+"f": "kinn.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Kinn.ogg"
+},
+"Kino": {
+"a": "Jeuwre",
+"f": "kino.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Kino.ogg"
+},
+"Kiosk": {
+"a": "Jeuwre",
+"f": "kiosk.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Kiosk.ogg"
+},
+"Kirche": {
+"a": "Kampy",
+"f": "kirche.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Kirche.ogg"
+},
+"Kirsche": {
+"a": "Jeuwre",
+"f": "kirsche.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Kirsche.ogg"
+},
+"Kissen": {
+"a": "Jeuwre",
+"f": "kissen.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Kissen.ogg"
+},
+"Klasse": {
+"a": "Jeuwre",
+"f": "klasse.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Klasse.ogg"
+},
+"Klavier": {
+"a": "Jeuwre",
+"f": "klavier.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Klavier.ogg"
+},
+"Kleid": {
+"a": "Kampy",
+"f": "kleid.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Kleid.ogg"
+},
+"Kleidung": {
+"a": "Kampy",
+"f": "kleidung.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Kleidung.ogg"
+},
+"Klima": {
+"a": "Jeuwre",
+"f": "klima.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Klima.ogg"
+},
+"Kneipe": {
+"a": "Jeuwre",
+"f": "kneipe.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Kneipe.ogg"
+},
+"Knie": {
+"a": "Bleibein",
+"f": "knie.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Knie.ogg"
+},
+"Knoblauch": {
+"a": "Jeuwre",
+"f": "knoblauch.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Knoblauch2.ogg"
+},
+"Knochen": {
+"a": "Kampy",
+"f": "knochen.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Knochen.ogg"
+},
+"Knopf": {
+"a": "joni",
+"f": "knopf.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Knopf.ogg"
+},
+"Koch": {
+"a": "Balû",
+"f": "koch.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Koch.ogg"
+},
+"Koffer": {
+"a": "Jeuwre",
+"f": "koffer.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Koffer.ogg"
+},
+"Kollege": {
+"a": "Bleibein",
+"f": "kollege.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Kollege.ogg"
+},
+"Kollegin": {
+"a": "Jeuwre",
+"f": "kollegin.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Kollegin.ogg"
+},
+"Konferenz": {
+"a": "Speaker: Sebastian Wallroth Recorder: Sebastian Wallroth",
+"f": "konferenz.mp3",
+"l": "CC0",
+"s": "https://commons.wikimedia.org/wiki/File:LL-Q188_(deu)-Sebastian_Wallroth-Konferenz.wav"
+},
+"Konto": {
+"a": "Jeuwre",
+"f": "konto.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Konto.ogg"
+},
+"Konzert": {
+"a": "Jeuwre",
+"f": "konzert.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Konzert.ogg"
+},
+"Kopf": {
+"a": "Kampy",
+"f": "kopf.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Kopf.ogg"
+},
+"Kopfhörer": {
+"a": "Jeuwre",
+"f": "kopfhoerer.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Kopfh%C3%B6rer.ogg"
+},
+"Kostüm": {
+"a": "Jeuwre",
+"f": "kostuem.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Kost%C3%BCm.ogg"
+},
+"Krankenhaus": {
+"a": "Kampy",
+"f": "krankenhaus.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Krankenhaus.ogg"
+},
+"Krankheit": {
+"a": "Jeuwre",
+"f": "krankheit.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Krankheit.ogg"
+},
+"Krawatte": {
+"a": "Jeuwre",
+"f": "krawatte.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Krawatte.ogg"
+},
+"Kredit": {
+"a": "Jeuwre",
+"f": "kredit.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Kredit.ogg"
+},
+"Kreditkarte": {
+"a": "Jeuwre",
+"f": "kreditkarte.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Kreditkarte.ogg"
+},
+"Kreide": {
+"a": "Jeuwre",
+"f": "kreide.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Kreide.ogg"
+},
+"Kreuzung": {
+"a": "Jeuwre",
+"f": "kreuzung.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Kreuzung.ogg"
+},
+"Krieg": {
+"a": "Jeuwre",
+"f": "krieg.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Krieg.ogg"
+},
+"Krokodil": {
+"a": "Jeuwre",
+"f": "krokodil.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Krokodil.ogg"
 },
 "Kuchen": {
 "a": "Kampy",
@@ -47,11 +2141,2099 @@
 "l": "CC BY-SA 3.0",
 "s": "https://commons.wikimedia.org/wiki/File:De-Kuchen.ogg"
 },
+"Kugelschreiber": {
+"a": "Jeuwre",
+"f": "kugelschreiber.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Kugelschreiber.ogg"
+},
+"Kuh": {
+"a": "Kampy",
+"f": "kuh.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Kuh.ogg"
+},
+"Kunde": {
+"a": "Kampy",
+"f": "kunde.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Kunde.ogg"
+},
+"Kunst": {
+"a": "Jeuwre",
+"f": "kunst.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Kunst.ogg"
+},
+"Kurs": {
+"a": "Jeuwre",
+"f": "kurs.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Kurs.ogg"
+},
+"Käse": {
+"a": "Bleibein",
+"f": "kaese.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-K%C3%A4se.ogg"
+},
+"Körper": {
+"a": "Jeuwre",
+"f": "koerper.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-K%C3%B6rper.ogg"
+},
+"Küche": {
+"a": "Jeuwre",
+"f": "kueche.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-K%C3%BCche.ogg"
+},
+"Kühlschrank": {
+"a": "Kampy",
+"f": "kuehlschrank.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-K%C3%BChlschrank.ogg"
+},
+"Kündigung": {
+"a": "Jeuwre",
+"f": "kuendigung.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-K%C3%BCndigung.ogg"
+},
+"Küste": {
+"a": "Jeuwre",
+"f": "kueste.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-K%C3%BCste.ogg"
+},
+"Ladegerät": {
+"a": "Jeuwre",
+"f": "ladegeraet.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Ladeger%C3%A4t.ogg"
+},
+"Laden": {
+"a": "Jeuwre",
+"f": "laden.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Laden.ogg"
+},
+"Lampe": {
+"a": "Kampy",
+"f": "lampe.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Lampe.ogg"
+},
+"Landschaft": {
+"a": "Jeuwre",
+"f": "landschaft.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Landschaft.ogg"
+},
+"Laptop": {
+"a": "User:Tosca",
+"f": "laptop.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Laptop.ogg"
+},
+"Lautsprecher": {
+"a": "Jeuwre",
+"f": "lautsprecher.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Lautsprecher.ogg"
+},
+"Leben": {
+"a": "Dinock90",
+"f": "leben.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Leben.ogg"
+},
+"Lebenslauf": {
+"a": "Speaker: Sebastian Wallroth Recorder: Sebastian Wallroth",
+"f": "lebenslauf.mp3",
+"l": "CC0",
+"s": "https://commons.wikimedia.org/wiki/File:LL-Q188_(deu)-Sebastian_Wallroth-Lebenslauf.wav"
+},
+"Lehrer": {
+"a": "Kampy",
+"f": "lehrer.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Lehrer.ogg"
+},
+"Lehrerin": {
+"a": "Jeuwre",
+"f": "lehrerin.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Lehrerin.ogg"
+},
+"Liebe": {
+"a": "Pill",
+"f": "liebe.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Liebe.ogg"
+},
+"Lied": {
+"a": "Jeuwre",
+"f": "lied.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Lied.ogg"
+},
+"Limonade": {
+"a": "Jeuwre",
+"f": "limonade.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Limonade.ogg"
+},
+"Lineal": {
+"a": "Jeuwre",
+"f": "lineal.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Lineal.ogg"
+},
+"Link": {
+"a": "Jeuwre",
+"f": "link.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Link.ogg"
+},
+"Lippe": {
+"a": "Kampy",
+"f": "lippe.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Lippe.ogg"
+},
+"Lohn": {
+"a": "Kampy",
+"f": "lohn.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Lohn.ogg"
+},
+"Luft": {
+"a": "Sebastian Negraszus",
+"f": "luft.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Luft.ogg"
+},
+"Lunge": {
+"a": "Jeuwre",
+"f": "lunge.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Lunge.ogg"
+},
+"Löffel": {
+"a": "Jeuwre",
+"f": "loeffel.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-L%C3%B6ffel.ogg"
+},
+"Lösung": {
+"a": "Jeuwre",
+"f": "loesung.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-L%C3%B6sung.ogg"
+},
+"Löwe": {
+"a": "Kampy",
+"f": "loewe.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-L%C3%B6we.ogg"
+},
+"Lüge": {
+"a": "Jeuwre",
+"f": "luege.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-L%C3%BCge.ogg"
+},
+"Magen": {
+"a": "Kampy",
+"f": "magen.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Magen.ogg"
+},
+"Mahlzeit": {
+"a": "Jeuwre",
+"f": "mahlzeit.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Mahlzeit.ogg"
+},
+"Mai": {
+"a": "joni",
+"f": "mai.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Mai.ogg"
+},
+"Mann": {
+"a": "joni",
+"f": "mann.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Mann.ogg"
+},
+"Mannschaft": {
+"a": "Jeuwre",
+"f": "mannschaft.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Mannschaft.ogg"
+},
+"Mantel": {
+"a": "Kampy",
+"f": "mantel.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Mantel.ogg"
+},
+"Marke": {
+"a": "Jeuwre",
+"f": "marke.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Marke.ogg"
+},
+"Markt": {
+"a": "Jeuwre",
+"f": "markt.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Markt.ogg"
+},
+"Mathematik": {
+"a": "Jeuwre",
+"f": "mathematik.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Mathematik.ogg"
+},
+"Maus": {
+"a": "Kampy",
+"f": "maus.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Maus.ogg"
+},
+"Medikament": {
+"a": "Jeuwre",
+"f": "medikament.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Medikament.ogg"
+},
+"Meer": {
+"a": "Kampy",
+"f": "meer.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Meer.ogg"
+},
+"Mehl": {
+"a": "Gbeckmann",
+"f": "mehl.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Mehl.ogg"
+},
+"Meinung": {
+"a": "Jeuwre",
+"f": "meinung.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Meinung.ogg"
+},
+"Mensch": {
+"a": "No machine-readable author provided. Cyrotux assumed (based on copyright claims).",
+"f": "mensch.mp3",
+"l": "CC BY-SA 2.5",
+"s": "https://commons.wikimedia.org/wiki/File:De-Mensch.ogg"
+},
+"Messer": {
+"a": "Kampy",
+"f": "messer.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Messer.ogg"
+},
+"Metzgerei": {
+"a": "Jeuwre",
+"f": "metzgerei.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Metzgerei.ogg"
+},
+"Miete": {
+"a": "Jeuwre",
+"f": "miete.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Miete.ogg"
+},
+"Mikrowelle": {
+"a": "Jeuwre",
+"f": "mikrowelle.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Mikrowelle.ogg"
+},
+"Milch": {
+"a": "Kampy",
+"f": "milch.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Milch.ogg"
+},
+"Minute": {
+"a": "Kampy",
+"f": "minute.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Minute.ogg"
+},
+"Mitarbeiter": {
+"a": "Jeuwre",
+"f": "mitarbeiter.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Mitarbeiter.ogg"
+},
+"Mittag": {
+"a": "Kampy",
+"f": "mittag.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Mittag.ogg"
+},
+"Mittagessen": {
+"a": "Kampy",
+"f": "mittagessen.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Mittagessen.ogg"
+},
+"Mitternacht": {
+"a": "Kampy",
+"f": "mitternacht.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Mitternacht.ogg"
+},
+"Mittwoch": {
+"a": "Erkan Yilmaz",
+"f": "mittwoch.mp3",
+"l": "GFDL",
+"s": "https://commons.wikimedia.org/wiki/File:De-Mittwoch.oga"
+},
+"Mode": {
+"a": "Jeuwre",
+"f": "mode.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Mode.ogg"
+},
+"Moment": {
+"a": "Jeuwre",
+"f": "moment.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Moment.ogg"
+},
+"Monat": {
+"a": "Kampy",
+"f": "monat.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Monat.ogg"
+},
+"Mond": {
+"a": "Jeuwre",
+"f": "mond.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Mond.ogg"
+},
+"Montag": {
+"a": "Erkan Yilmaz",
+"f": "montag.mp3",
+"l": "GFDL",
+"s": "https://commons.wikimedia.org/wiki/File:Montag.ogg"
+},
+"Morgen": {
+"a": "",
+"f": "morgen.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Morgen.ogg"
+},
+"Mund": {
+"a": "Kampy",
+"f": "mund.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Mund.ogg"
+},
+"Museum": {
+"a": "Kampy",
+"f": "museum.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Museum.ogg"
+},
+"Musik": {
+"a": "Jeuwre",
+"f": "musik.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Musik.ogg"
+},
+"Mut": {
+"a": "Jeuwre",
+"f": "mut.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Mut2.oga"
+},
+"Mutter": {
+"a": "Kampy",
+"f": "mutter.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Mutter.ogg"
+},
+"Mädchen": {
+"a": "joni",
+"f": "maedchen.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-M%C3%A4dchen.ogg"
+},
+"Möglichkeit": {
+"a": "Jeuwre",
+"f": "moeglichkeit.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-M%C3%B6glichkeit.ogg"
+},
+"Mücke": {
+"a": "Jeuwre",
+"f": "muecke.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-M%C3%BCcke.ogg"
+},
+"Müll": {
+"a": "Jeuwre",
+"f": "muell.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-M%C3%BCll.ogg"
+},
+"Münze": {
+"a": "Kampy",
+"f": "muenze.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-M%C3%BCnze.ogg"
+},
+"Müsli": {
+"a": "Sebastian Negraszus",
+"f": "muesli.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-M%C3%BCsli.ogg"
+},
+"Mütze": {
+"a": "Kampy",
+"f": "muetze.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-M%C3%BCtze.ogg"
+},
+"Nachbar": {
+"a": "Kampy",
+"f": "nachbar.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Nachbar.ogg"
+},
+"Nachmittag": {
+"a": "Kampy",
+"f": "nachmittag.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Nachmittag.ogg"
+},
+"Nachname": {
+"a": "Jeuwre",
+"f": "nachname.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Nachname.ogg"
+},
+"Nachricht": {
+"a": "Jeuwre",
+"f": "nachricht.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Nachricht.ogg"
+},
+"Nacht": {
+"a": "Kampy",
+"f": "nacht.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Nacht.ogg"
+},
+"Nachtisch": {
+"a": "Jeuwre",
+"f": "nachtisch.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Nachtisch.ogg"
+},
+"Nagel": {
+"a": "Kampy",
+"f": "nagel.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Nagel.ogg"
+},
+"Name": {
+"a": "Jeuwre",
+"f": "name.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Name2.ogg"
+},
+"Nase": {
+"a": "Kampy",
+"f": "nase.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Nase.ogg"
+},
+"Natur": {
+"a": "Jeuwre",
+"f": "natur.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Natur2.ogg"
+},
+"Nebel": {
+"a": "Jeuwre",
+"f": "nebel.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Nebel.ogg"
+},
+"Neffe": {
+"a": "User:Tosca",
+"f": "neffe.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Neffe.ogg"
+},
+"Nest": {
+"a": "Jeuwre",
+"f": "nest.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Nest.ogg"
+},
+"Netzwerk": {
+"a": "Jeuwre",
+"f": "netzwerk.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Netzwerk.ogg"
+},
+"Nichte": {
+"a": "User:Tosca",
+"f": "nichte.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Nichte.ogg"
+},
+"Niederlage": {
+"a": "Jeuwre",
+"f": "niederlage.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Niederlage.ogg"
+},
+"Note": {
+"a": "Jeuwre",
+"f": "note.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Note.ogg"
+},
+"Notfall": {
+"a": "Jeuwre",
+"f": "notfall.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Notfall.ogg"
+},
+"Nudel": {
+"a": "Kampy",
+"f": "nudel.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Nudel.ogg"
+},
+"Nuss": {
+"a": "Gbeckmann",
+"f": "nuss.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Nuss.ogg"
+},
+"Obst": {
+"a": "Kampy",
+"f": "obst.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Obst.ogg"
+},
+"Ofen": {
+"a": "Jeuwre",
+"f": "ofen.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Ofen.ogg"
+},
+"Ohr": {
+"a": "Kampy",
+"f": "ohr.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Ohr.ogg"
+},
+"Ohrring": {
+"a": "Jeuwre",
+"f": "ohrring.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Ohrring.ogg"
+},
+"Oma": {
+"a": "Dinock90",
+"f": "oma.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Oma.ogg"
+},
+"Onkel": {
+"a": "Kampy",
+"f": "onkel.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Onkel.ogg"
+},
+"Opa": {
+"a": "Dinock90",
+"f": "opa.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Opa.ogg"
+},
+"Orange": {
+"a": "Kampy",
+"f": "orange.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Orange.ogg"
+},
+"Ordner": {
+"a": "Jeuwre",
+"f": "ordner.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Ordner.ogg"
+},
+"Ozean": {
+"a": "Kampy",
+"f": "ozean.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Ozean.ogg"
+},
+"Paar": {
+"a": "Jeuwre",
+"f": "paar.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Paar.ogg"
+},
+"Packung": {
+"a": "Jeuwre",
+"f": "packung.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Packung.ogg"
+},
+"Paket": {
+"a": "Jeuwre",
+"f": "paket.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Paket.ogg"
+},
+"Papagei": {
+"a": "Jeuwre",
+"f": "papagei.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Papagei.ogg"
+},
+"Papier": {
+"a": "Kampy",
+"f": "papier.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Papier.ogg"
+},
+"Park": {
+"a": "Kampy",
+"f": "park.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Park.ogg"
+},
+"Parkplatz": {
+"a": "Jeuwre",
+"f": "parkplatz.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Parkplatz.ogg"
+},
+"Partner": {
+"a": "Jeuwre",
+"f": "partner.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Partner.ogg"
+},
+"Party": {
+"a": "Jeuwre",
+"f": "party.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Party.ogg"
+},
+"Pass": {
+"a": "Jeuwre",
+"f": "pass.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Pass.ogg"
+},
+"Passwort": {
+"a": "Jeuwre",
+"f": "passwort.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Passwort.ogg"
+},
+"Pause": {
+"a": "Jeuwre",
+"f": "pause.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Pause.ogg"
+},
+"Person": {
+"a": "joni",
+"f": "person.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Person.ogg"
+},
+"Pfanne": {
+"a": "Jeuwre",
+"f": "pfanne.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Pfanne.ogg"
+},
+"Pfeffer": {
+"a": "Kampy",
+"f": "pfeffer.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Pfeffer.ogg"
+},
+"Pferd": {
+"a": "Kampy",
+"f": "pferd.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Pferd.ogg"
+},
+"Pfirsich": {
+"a": "Kampy",
+"f": "pfirsich.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Pfirsich.ogg"
+},
+"Pflanze": {
+"a": "Jeuwre",
+"f": "pflanze.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Pflanze.ogg"
+},
+"Pflicht": {
+"a": "Jeuwre",
+"f": "pflicht.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Pflicht.ogg"
+},
+"Pilz": {
+"a": "Jeuwre",
+"f": "pilz.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Pilz.ogg"
+},
+"Pinguin": {
+"a": "Kampy",
+"f": "pinguin.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Pinguin.ogg"
+},
+"Pizza": {
+"a": "Holunder Gabriel",
+"f": "pizza.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Pizza.ogg"
+},
+"Platz": {
+"a": "Jeuwre",
+"f": "platz.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Platz.ogg"
+},
+"Polizei": {
+"a": "Jeuwre",
+"f": "polizei.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Polizei.ogg"
+},
+"Portemonnaie": {
+"a": "Jeuwre",
+"f": "portemonnaie.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Portemonnaie.ogg"
+},
+"Post": {
+"a": "Bleibein",
+"f": "post.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Post.ogg"
+},
+"Praktikum": {
+"a": "Jeuwre",
+"f": "praktikum.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Praktikum.ogg"
+},
+"Preis": {
+"a": "Jeuwre",
+"f": "preis.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Preis.ogg"
+},
+"Problem": {
+"a": "Jeuwre",
+"f": "problem.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Problem.ogg"
+},
+"Programm": {
+"a": "Jeuwre",
+"f": "programm.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Programm.ogg"
+},
+"Projekt": {
+"a": "joni",
+"f": "projekt.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Projekt.ogg"
+},
+"Prüfung": {
+"a": "Jeuwre",
+"f": "pruefung.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Pr%C3%BCfung.ogg"
+},
+"Pullover": {
+"a": "Kampy",
+"f": "pullover.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Pullover.ogg"
+},
+"Puzzle": {
+"a": "Jeuwre",
+"f": "puzzle.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Puzzle.ogg"
+},
+"Qualität": {
+"a": "Jeuwre",
+"f": "qualitaet.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Qualit%C3%A4t.ogg"
+},
+"Quittung": {
+"a": "Jeuwre",
+"f": "quittung.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Quittung.ogg"
+},
+"Rabatt": {
+"a": "Jeuwre",
+"f": "rabatt.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Rabatt.ogg"
+},
+"Radiergummi": {
+"a": "Jeuwre",
+"f": "radiergummi.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Radiergummi.ogg"
+},
+"Radio": {
+"a": "Kampy",
+"f": "radio.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Radio.ogg"
+},
+"Rathaus": {
+"a": "Jeuwre",
+"f": "rathaus.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Rathaus.ogg"
+},
+"Rechnung": {
+"a": "Kampy",
+"f": "rechnung.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Rechnung.ogg"
+},
+"Recht": {
+"a": "Jeuwre",
+"f": "recht.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Recht.ogg"
+},
+"Regal": {
+"a": "Jeuwre",
+"f": "regal.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Regal.ogg"
+},
+"Regen": {
+"a": "Kampy",
+"f": "regen.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Regen.ogg"
+},
+"Regenbogen": {
+"a": "Lars Engelmann",
+"f": "regenbogen.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Regenbogen.ogg"
+},
+"Regenschirm": {
+"a": "Jeuwre",
+"f": "regenschirm.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Regenschirm.ogg"
+},
+"Reis": {
+"a": "Kampy",
+"f": "reis.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Reis.ogg"
+},
+"Reise": {
+"a": "Jeuwre",
+"f": "reise.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Reise.ogg"
+},
+"Reißverschluss": {
+"a": "Jeuwre",
+"f": "reissverschluss.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Rei%C3%9Fverschluss.ogg"
+},
+"Rennen": {
+"a": "Jeuwre",
+"f": "rennen.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Rennen.ogg"
+},
+"Reservierung": {
+"a": "Jeuwre",
+"f": "reservierung.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Reservierung.ogg"
+},
+"Respekt": {
+"a": "Jeuwre",
+"f": "respekt.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Respekt.ogg"
+},
+"Restaurant": {
+"a": "Kampy",
+"f": "restaurant.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Restaurant.ogg"
+},
+"Rezept": {
+"a": "Jeuwre",
+"f": "rezept.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Rezept.ogg"
+},
+"Rezeption": {
+"a": "Jeuwre",
+"f": "rezeption.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Rezeption.ogg"
+},
+"Ring": {
+"a": "Jeuwre",
+"f": "ring.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Ring.ogg"
+},
+"Roboter": {
+"a": "Jeuwre",
+"f": "roboter.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Roboter.ogg"
+},
+"Rock": {
+"a": "Kampy",
+"f": "rock.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Rock.ogg"
+},
+"Roman": {
+"a": "Jeuwre",
+"f": "roman.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Roman.ogg"
+},
+"Rucksack": {
+"a": "Jeuwre",
+"f": "rucksack.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Rucksack.ogg"
+},
+"Ruhe": {
+"a": "Jeuwre",
+"f": "ruhe.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Ruhe.ogg"
+},
+"Rücken": {
+"a": "Jeuwre",
+"f": "ruecken.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-R%C3%BCcken.ogg"
+},
+"Saft": {
+"a": "Kampy",
+"f": "saft.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Saft.ogg"
+},
+"Salat": {
+"a": "Kampy",
+"f": "salat.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Salat.ogg"
+},
+"Salz": {
+"a": "Kampy",
+"f": "salz.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Salz.ogg"
+},
+"Samstag": {
+"a": "Erkan Yilmaz",
+"f": "samstag.mp3",
+"l": "GFDL",
+"s": "https://commons.wikimedia.org/wiki/File:De-Samstag-2.oga"
+},
+"Sand": {
+"a": "Jeuwre",
+"f": "sand.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Sand.ogg"
+},
+"Sandale": {
+"a": "Kampy",
+"f": "sandale.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Sandale.ogg"
+},
+"Satz": {
+"a": "Jeuwre",
+"f": "satz.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Satz2.ogg"
+},
+"Schach": {
+"a": "Jeuwre",
+"f": "schach.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Schach.ogg"
+},
+"Schaf": {
+"a": "User:Tosca",
+"f": "schaf.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Schaf.ogg"
+},
+"Schal": {
+"a": "Jeuwre",
+"f": "schal.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Schal.ogg"
+},
+"Scham": {
+"a": "Jeuwre",
+"f": "scham.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Scham.ogg"
+},
+"Schein": {
+"a": "Jeuwre",
+"f": "schein.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Schein.ogg"
+},
+"Schere": {
+"a": "Kampy",
+"f": "schere.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Schere.ogg"
+},
+"Schiff": {
+"a": "Kampy",
+"f": "schiff.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Schiff.ogg"
+},
+"Schildkröte": {
+"a": "Jeuwre",
+"f": "schildkroete.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Schildkr%C3%B6te.ogg"
+},
+"Schinken": {
+"a": "Gbeckmann",
+"f": "schinken.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Schinken.ogg"
+},
+"Schlafanzug": {
+"a": "Jeuwre",
+"f": "schlafanzug.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Schlafanzug.ogg"
+},
+"Schlafzimmer": {
+"a": "Jeuwre",
+"f": "schlafzimmer.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Schlafzimmer.ogg"
+},
+"Schlange": {
+"a": "Kampy",
+"f": "schlange.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Schlange.ogg"
+},
+"Schloss": {
+"a": "Jeuwre",
+"f": "schloss.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Schloss.ogg"
+},
+"Schlüssel": {
+"a": "Jeuwre",
+"f": "schluessel.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Schl%C3%BCssel.ogg"
+},
+"Schmerz": {
+"a": "Kampy",
+"f": "schmerz.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Schmerz.ogg"
+},
+"Schmetterling": {
+"a": "Jeuwre",
+"f": "schmetterling.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Schmetterling.ogg"
+},
+"Schnaps": {
+"a": "Sebastian Negraszus",
+"f": "schnaps.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Schnaps.ogg"
+},
+"Schnee": {
+"a": "No machine-readable author provided. S.~commonswiki assumed (based on copyright claims).",
+"f": "schnee.mp3",
+"l": "Public domain",
+"s": "https://commons.wikimedia.org/wiki/File:De-Schnee.ogg"
+},
+"Schokolade": {
+"a": "User:Tosca",
+"f": "schokolade.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Schokolade.ogg"
+},
+"Schrank": {
+"a": "Jeuwre",
+"f": "schrank.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Schrank.ogg"
+},
+"Schreibtisch": {
+"a": "Kampy",
+"f": "schreibtisch.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Schreibtisch.ogg"
+},
+"Schuh": {
+"a": "Kampy",
+"f": "schuh.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Schuh.ogg"
+},
+"Schuld": {
+"a": "Jeuwre",
+"f": "schuld.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Schuld.ogg"
+},
+"Schule": {
+"a": "Jeuwre",
+"f": "schule.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Schule.ogg"
+},
+"Schulter": {
+"a": "Kampy",
+"f": "schulter.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Schulter.ogg"
+},
+"Schwanz": {
+"a": "Jeuwre",
+"f": "schwanz.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Schwanz.ogg"
+},
+"Schwein": {
+"a": "Kampy",
+"f": "schwein.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Schwein.ogg"
+},
+"Schwester": {
+"a": "joni",
+"f": "schwester.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Schwester.ogg"
+},
+"Schwimmbad": {
+"a": "Jeuwre",
+"f": "schwimmbad.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Schwimmbad.ogg"
+},
+"Schüler": {
+"a": "Kampy",
+"f": "schueler.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Sch%C3%BCler.ogg"
+},
+"Schülerin": {
+"a": "Jeuwre",
+"f": "schuelerin.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Sch%C3%BClerin.ogg"
+},
+"Schüssel": {
+"a": "Jeuwre",
+"f": "schuessel.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Sch%C3%BCssel.ogg"
+},
+"See": {
+"a": "Kampy",
+"f": "see.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-See.ogg"
+},
+"Sehenswürdigkeit": {
+"a": "Jeuwre",
+"f": "sehenswuerdigkeit.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Sehensw%C3%BCrdigkeit.ogg"
+},
+"Seife": {
+"a": "Jeuwre",
+"f": "seife.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Seife.ogg"
+},
+"Seite": {
+"a": "Dinock90",
+"f": "seite.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Seite.ogg"
+},
+"Sekt": {
+"a": "Jeuwre",
+"f": "sekt.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Sekt.ogg"
+},
+"Sekunde": {
+"a": "Kampy",
+"f": "sekunde.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Sekunde.ogg"
+},
+"Senf": {
+"a": "Achim Raschka (talk)",
+"f": "senf.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Senf.ogg"
+},
+"Serie": {
+"a": "Jeuwre",
+"f": "serie.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Serie.ogg"
+},
+"Server": {
+"a": "Jeuwre",
+"f": "server.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Server.ogg"
+},
+"Serviette": {
+"a": "Jeuwre",
+"f": "serviette.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Serviette.ogg"
+},
+"Sicherheit": {
+"a": "Jeuwre",
+"f": "sicherheit.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Sicherheit.ogg"
+},
+"Sieg": {
+"a": "Jeuwre",
+"f": "sieg.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Sieg.ogg"
+},
+"Silvester": {
+"a": "Edward Montgomery Harrington",
+"f": "silvester.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Silvester.ogg"
+},
+"Sitzplatz": {
+"a": "Jeuwre",
+"f": "sitzplatz.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Sitzplatz.ogg"
+},
+"Sitzung": {
+"a": "Jeuwre",
+"f": "sitzung.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Sitzung.ogg"
+},
+"Smartphone": {
+"a": "Jeuwre",
+"f": "smartphone.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Smartphone.ogg"
+},
+"Socke": {
+"a": "StMH",
+"f": "socke.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Socke.ogg"
+},
+"Sofa": {
+"a": "Kampy",
+"f": "sofa.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Sofa.ogg"
+},
+"Software": {
+"a": "Jeuwre",
+"f": "software.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Software.ogg"
+},
+"Sohn": {
+"a": "Jeuwre",
+"f": "sohn.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Sohn.ogg"
+},
+"Sommer": {
+"a": "T.Voekler",
+"f": "sommer.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Sommer.ogg"
+},
+"Sonne": {
+"a": "",
+"f": "sonne.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Sonne.ogg"
+},
+"Sonnenbrille": {
+"a": "Jeuwre",
+"f": "sonnenbrille.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Sonnenbrille.ogg"
+},
+"Sonntag": {
+"a": "Jeuwre",
+"f": "sonntag.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Sonntag2.ogg"
+},
+"Sorge": {
+"a": "Jeuwre",
+"f": "sorge.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Sorge.ogg"
+},
+"Soße": {
+"a": "Jeuwre",
+"f": "sosse.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-So%C3%9Fe.ogg"
+},
+"Spaziergang": {
+"a": "Jeuwre",
+"f": "spaziergang.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Spaziergang.ogg"
+},
+"Spaß": {
+"a": "Jeuwre",
+"f": "spass.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Spa%C3%9F.ogg"
+},
+"Speicher": {
+"a": "Jeuwre",
+"f": "speicher.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Speicher.ogg"
+},
+"Speisekarte": {
+"a": "Jeuwre",
+"f": "speisekarte.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Speisekarte.ogg"
+},
+"Spiegel": {
+"a": "Kampy",
+"f": "spiegel.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Spiegel.ogg"
+},
+"Spiel": {
+"a": "Jeuwre",
+"f": "spiel.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Spiel.ogg"
+},
+"Spieler": {
+"a": "Jeuwre",
+"f": "spieler.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Spieler.ogg"
+},
+"Spielplatz": {
+"a": "Jeuwre",
+"f": "spielplatz.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Spielplatz.ogg"
+},
+"Spinne": {
+"a": "Jeuwre",
+"f": "spinne.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Spinne.ogg"
+},
+"Sport": {
+"a": "Edward Montgomery Harrington",
+"f": "sport.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Sport.ogg"
+},
+"Sprache": {
+"a": "Edward Montgomery Harrington",
+"f": "sprache.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Sprache.ogg"
+},
+"Spülmaschine": {
+"a": "Speaker: Sebastian Wallroth Recorder: Sebastian Wallroth",
+"f": "spuelmaschine.mp3",
+"l": "CC0",
+"s": "https://commons.wikimedia.org/wiki/File:LL-Q188_(deu)-Sebastian_Wallroth-Sp%C3%BClmaschine.wav"
+},
+"Stadion": {
+"a": "Bleibein",
+"f": "stadion.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Stadion.ogg"
+},
+"Stadt": {
+"a": "T.Voekler",
+"f": "stadt.mp3",
+"l": "Public domain",
+"s": "https://commons.wikimedia.org/wiki/File:De-Stadt.ogg"
+},
+"Stadtplan": {
+"a": "Jeuwre",
+"f": "stadtplan.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Stadtplan.ogg"
+},
+"Stadtteil": {
+"a": "Jeuwre",
+"f": "stadtteil.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Stadtteil.ogg"
+},
 "Stau": {
 "a": "Jeuwre",
 "f": "stau.mp3",
 "l": "CC BY-SA 4.0",
 "s": "https://commons.wikimedia.org/wiki/File:De-Stau.ogg"
+},
+"Steckdose": {
+"a": "Speaker: Sebastian Wallroth Recorder: Sebastian Wallroth",
+"f": "steckdose.mp3",
+"l": "CC0",
+"s": "https://commons.wikimedia.org/wiki/File:LL-Q188_(deu)-Sebastian_Wallroth-Steckdose.wav"
+},
+"Stein": {
+"a": "User:Tosca",
+"f": "stein.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Stein.ogg"
+},
+"Stelle": {
+"a": "Jeuwre",
+"f": "stelle.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Stelle.ogg"
+},
+"Stern": {
+"a": "Bleibein",
+"f": "stern.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Stern.ogg"
+},
+"Steuer": {
+"a": "StMH",
+"f": "steuer.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Steuer.ogg"
+},
+"Stiefel": {
+"a": "Jeuwre",
+"f": "stiefel.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Stiefel.ogg"
+},
+"Stipendium": {
+"a": "Jeuwre",
+"f": "stipendium.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Stipendium.ogg"
+},
+"Stirn": {
+"a": "Kampy",
+"f": "stirn.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Stirn.ogg"
+},
+"Stoff": {
+"a": "Jeuwre",
+"f": "stoff.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Stoff.ogg"
+},
+"Stolz": {
+"a": "Jeuwre",
+"f": "stolz.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Stolz.ogg"
+},
+"Strand": {
+"a": "Kampy",
+"f": "strand.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Strand.ogg"
+},
+"Straße": {
+"a": "Kampy",
+"f": "strasse.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Stra%C3%9Fe.ogg"
+},
+"Straßenbahn": {
+"a": "Jeuwre",
+"f": "strassenbahn.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Stra%C3%9Fenbahn.ogg"
+},
+"Stress": {
+"a": "Jeuwre",
+"f": "stress.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Stress.ogg"
+},
+"Strohhalm": {
+"a": "Jeuwre",
+"f": "strohhalm.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Strohhalm.ogg"
+},
+"Strom": {
+"a": "Jeuwre",
+"f": "strom.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Strom.oga"
+},
+"Strumpfhose": {
+"a": "Jeuwre",
+"f": "strumpfhose.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Strumpfhose.ogg"
+},
+"Student": {
+"a": "Kampy",
+"f": "student.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Student.ogg"
+},
+"Studentin": {
+"a": "Jeuwre",
+"f": "studentin.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Studentin.ogg"
+},
+"Studium": {
+"a": "Jeuwre",
+"f": "studium.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Studium.ogg"
+},
+"Stuhl": {
+"a": "T.Voekler",
+"f": "stuhl.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Stuhl.ogg"
+},
+"Stunde": {
+"a": "Kampy",
+"f": "stunde.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Stunde.ogg"
+},
+"Sturm": {
+"a": "Kampy",
+"f": "sturm.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Sturm.ogg"
+},
+"Stück": {
+"a": "Jeuwre",
+"f": "stueck.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-St%C3%BCck.ogg"
+},
+"Suchmaschine": {
+"a": "Jeuwre",
+"f": "suchmaschine.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Suchmaschine.ogg"
+},
+"Supermarkt": {
+"a": "Kampy",
+"f": "supermarkt.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Supermarkt.ogg"
+},
+"Suppe": {
+"a": "Kampy",
+"f": "suppe.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Suppe.ogg"
+},
+"T-Shirt": {
+"a": "Jeuwre",
+"f": "t-shirt.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-T-Shirt.ogg"
+},
+"Tablet": {
+"a": "Jeuwre",
+"f": "tablet.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Tablet.ogg"
+},
+"Tablette": {
+"a": "Jeuwre",
+"f": "tablette.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Tablette.ogg"
+},
+"Tafel": {
+"a": "Jeuwre",
+"f": "tafel.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Tafel.ogg"
+},
+"Tag": {
+"a": "Kampy",
+"f": "tag.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Tag.ogg"
+},
+"Tal": {
+"a": "Jeuwre",
+"f": "tal.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Tal.ogg"
+},
+"Tankstelle": {
+"a": "Jeuwre",
+"f": "tankstelle.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Tankstelle.ogg"
+},
+"Tante": {
+"a": "Kampy",
+"f": "tante.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Tante.ogg"
+},
+"Tanz": {
+"a": "Jeuwre",
+"f": "tanz.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Tanz.ogg"
+},
+"Tasche": {
+"a": "Jeuwre",
+"f": "tasche.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Tasche.ogg"
+},
+"Tasse": {
+"a": "Kampy",
+"f": "tasse.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Tasse.ogg"
+},
+"Tastatur": {
+"a": "Jeuwre",
+"f": "tastatur.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Tastatur.ogg"
+},
+"Taxi": {
+"a": "Pill",
+"f": "taxi.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Taxi.ogg"
+},
+"Team": {
+"a": "Jeuwre",
+"f": "team.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Team.ogg"
+},
+"Technik": {
+"a": "Balû",
+"f": "technik.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Technik.ogg"
+},
+"Tee": {
+"a": "Kampy",
+"f": "tee.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Tee.ogg"
+},
+"Teller": {
+"a": "Jeuwre",
+"f": "teller.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Teller.ogg"
+},
+"Temperatur": {
+"a": "Jeuwre",
+"f": "temperatur.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Temperatur.ogg"
+},
+"Teppich": {
+"a": "Jeuwre",
+"f": "teppich.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Teppich.ogg"
+},
+"Termin": {
+"a": "Jeuwre",
+"f": "termin.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Termin.ogg"
+},
+"Test": {
+"a": "Jeuwre",
+"f": "test.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Test.ogg"
+},
+"Text": {
+"a": "Jeuwre",
+"f": "text.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Text.ogg"
+},
+"Theater": {
+"a": "Bleibein",
+"f": "theater.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Theater.ogg"
+},
+"Ticket": {
+"a": "Jeuwre",
+"f": "ticket.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Ticket.ogg"
+},
+"Tier": {
+"a": "Pill",
+"f": "tier.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Tier.ogg"
+},
+"Tiger": {
+"a": "",
+"f": "tiger.mp3",
+"l": "Public domain",
+"s": "https://commons.wikimedia.org/wiki/File:De-Tiger-pronunciation.ogg"
+},
+"Tisch": {
+"a": "Kampy",
+"f": "tisch.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Tisch.ogg"
+},
+"Tochter": {
+"a": "Alexandra Poelzlbauers, Vion Nicolas",
+"f": "tochter.mp3",
+"l": "CC BY 2.0 fr",
+"s": "https://commons.wikimedia.org/wiki/File:De-at-Tochter.ogg"
+},
+"Tod": {
+"a": "Jeuwre",
+"f": "tod.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Tod.ogg"
+},
+"Toilette": {
+"a": "Jeuwre",
+"f": "toilette.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Toilette.ogg"
+},
+"Tomate": {
+"a": "Jeuwre",
+"f": "tomate.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Tomate.ogg"
+},
+"Topf": {
+"a": "Jeuwre",
+"f": "topf.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Topf.ogg"
+},
+"Tor": {
+"a": "Jeuwre",
+"f": "tor.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Tor.ogg"
+},
+"Torte": {
+"a": "Jeuwre",
+"f": "torte.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Torte.ogg"
+},
+"Tourist": {
+"a": "Jeuwre",
+"f": "tourist.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Tourist.ogg"
+},
+"Training": {
+"a": "Jeuwre",
+"f": "training.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Training.ogg"
+},
+"Traube": {
+"a": "Kampy",
+"f": "traube.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Traube.ogg"
+},
+"Trauer": {
+"a": "Kampy",
+"f": "trauer.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Trauer.ogg"
+},
+"Traum": {
+"a": "User:Tosca",
+"f": "traum.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Traum.ogg"
+},
+"Treppe": {
+"a": "Jeuwre",
+"f": "treppe.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Treppe.ogg"
+},
+"Trinkgeld": {
+"a": "Jeuwre",
+"f": "trinkgeld.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Trinkgeld.ogg"
+},
+"Turm": {
+"a": "Jeuwre",
+"f": "turm.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Turm.ogg"
+},
+"Turnschuh": {
+"a": "Jeuwre",
+"f": "turnschuh.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Turnschuh.ogg"
+},
+"Tür": {
+"a": "Jeuwre",
+"f": "tuer.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-T%C3%BCr.ogg"
+},
+"Tüte": {
+"a": "Jeuwre",
+"f": "tuete.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-T%C3%BCte.ogg"
+},
+"U-Bahn": {
+"a": "Jeuwre",
+"f": "u-bahn.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-U-Bahn.ogg"
+},
+"Ufer": {
+"a": "Jeuwre",
+"f": "ufer.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Ufer.ogg"
+},
+"Uhr": {
+"a": "Kampy",
+"f": "uhr.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Uhr.ogg"
+},
+"Uhrzeit": {
+"a": "Kampy",
+"f": "uhrzeit.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Uhrzeit.ogg"
+},
+"Umkleidekabine": {
+"a": "Jeuwre",
+"f": "umkleidekabine.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Umkleidekabine.ogg"
+},
+"Umtausch": {
+"a": "Jeuwre",
+"f": "umtausch.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Umtausch.ogg"
+},
+"Umwelt": {
+"a": "Jeuwre",
+"f": "umwelt.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Umwelt.ogg"
+},
+"Universität": {
+"a": "Kampy",
+"f": "universitaet.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Universit%C3%A4t.ogg"
+},
+"Unterkunft": {
+"a": "Jeuwre",
+"f": "unterkunft.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Unterkunft.ogg"
+},
+"Unternehmen": {
+"a": "Jeuwre",
+"f": "unternehmen.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Unternehmen.ogg"
+},
+"Unterricht": {
+"a": "Jeuwre",
+"f": "unterricht.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Unterricht.ogg"
+},
+"Unterschied": {
+"a": "Jeuwre",
+"f": "unterschied.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Unterschied.ogg"
+},
+"Unterschrift": {
+"a": "Jeuwre",
+"f": "unterschrift.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Unterschrift.ogg"
+},
+"Unterwäsche": {
+"a": "Kampy",
+"f": "unterwaesche.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Unterw%C3%A4sche.ogg"
+},
+"Update": {
+"a": "Jeuwre",
+"f": "update.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Update.ogg"
+},
+"Urlaub": {
+"a": "Jeuwre",
+"f": "urlaub.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Urlaub.ogg"
+},
+"Vater": {
+"a": "Dinock90",
+"f": "vater.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Vater2.ogg"
+},
+"Verabredung": {
+"a": "Jeuwre",
+"f": "verabredung.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Verabredung.ogg"
+},
+"Verein": {
+"a": "Jeuwre",
+"f": "verein.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Verein.ogg"
+},
+"Vergangenheit": {
+"a": "Kampy",
+"f": "vergangenheit.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Vergangenheit.ogg"
+},
+"Verkäufer": {
+"a": "Kampy",
+"f": "verkaeufer.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Verk%C3%A4ufer.ogg"
+},
+"Verkäuferin": {
+"a": "Jeuwre",
+"f": "verkaeuferin.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Verk%C3%A4uferin.ogg"
+},
+"Verletzung": {
+"a": "Jeuwre",
+"f": "verletzung.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Verletzung.ogg"
+},
+"Verspätung": {
+"a": "Jeuwre",
+"f": "verspaetung.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Versp%C3%A4tung.ogg"
+},
+"Vertrag": {
+"a": "Jeuwre",
+"f": "vertrag.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Vertrag.ogg"
 },
 "Vertrauen": {
 "a": "Jeuwre",
@@ -59,10 +4241,448 @@
 "l": "CC BY-SA 4.0",
 "s": "https://commons.wikimedia.org/wiki/File:De-Vertrauen.ogg"
 },
+"Video": {
+"a": "Jeuwre",
+"f": "video.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Video.ogg"
+},
+"Viertel": {
+"a": "Jeuwre",
+"f": "viertel.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Viertel.ogg"
+},
+"Visum": {
+"a": "Jeuwre",
+"f": "visum.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Visum.ogg"
+},
+"Vogel": {
+"a": "T.Voekler",
+"f": "vogel.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Vogel.ogg"
+},
+"Vorhang": {
+"a": "Jeuwre",
+"f": "vorhang.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Vorhang.ogg"
+},
+"Vorlesung": {
+"a": "Jeuwre",
+"f": "vorlesung.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Vorlesung.ogg"
+},
+"Vormittag": {
+"a": "Kampy",
+"f": "vormittag.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Vormittag.ogg"
+},
+"Vorname": {
+"a": "Jeuwre",
+"f": "vorname.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Vorname.ogg"
+},
+"Vorspeise": {
+"a": "Jeuwre",
+"f": "vorspeise.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Vorspeise.ogg"
+},
+"Vorstellungsgespräch": {
+"a": "Jeuwre",
+"f": "vorstellungsgespraech.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Vorstellungsgespr%C3%A4ch.ogg"
+},
+"Vulkan": {
+"a": "Jeuwre",
+"f": "vulkan.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Vulkan.ogg"
+},
+"Wahrheit": {
+"a": "Jeuwre",
+"f": "wahrheit.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Wahrheit.ogg"
+},
+"Wal": {
+"a": "Kampy",
+"f": "wal.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Wal.ogg"
+},
+"Wald": {
+"a": "joni",
+"f": "wald.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Wald.ogg"
+},
+"Wand": {
+"a": "Kampy",
+"f": "wand.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Wand.ogg"
+},
+"Wanderung": {
+"a": "Jeuwre",
+"f": "wanderung.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Wanderung.ogg"
+},
+"Wange": {
+"a": "Jeuwre",
+"f": "wange.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Wange.ogg"
+},
+"Ware": {
+"a": "Kampy",
+"f": "ware.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Ware.ogg"
+},
+"Waschbecken": {
+"a": "Jeuwre",
+"f": "waschbecken.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Waschbecken.ogg"
+},
+"Waschmaschine": {
+"a": "Jeuwre",
+"f": "waschmaschine.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Waschmaschine.ogg"
+},
+"Wasser": {
+"a": "Tosca",
+"f": "wasser.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Wasser.ogg"
+},
+"Webseite": {
+"a": "Jeuwre",
+"f": "webseite.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Webseite.ogg"
+},
+"Wein": {
+"a": "Pill",
+"f": "wein.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Wein.ogg"
+},
+"Welle": {
+"a": "Jeuwre",
+"f": "welle.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Welle.ogg"
+},
+"Weste": {
+"a": "Jeuwre",
+"f": "weste.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Weste.oga"
+},
+"Wetter": {
+"a": "Kampy",
+"f": "wetter.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Wetter.ogg"
+},
+"Wind": {
+"a": "Kampy",
+"f": "wind.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Wind.ogg"
+},
+"Winter": {
+"a": "T.Voekler",
+"f": "winter.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Winter.ogg"
+},
+"Wissen": {
+"a": "Jeuwre",
+"f": "wissen.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Wissen.ogg"
+},
+"Wissenschaft": {
+"a": "Balû",
+"f": "wissenschaft.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Wissenschaft1.ogg"
+},
+"Woche": {
+"a": "Kampy",
+"f": "woche.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Woche.ogg"
+},
+"Wochenende": {
+"a": "Jeuwre",
+"f": "wochenende.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Wochenende.ogg"
+},
+"Wohnung": {
+"a": "Kampy",
+"f": "wohnung.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Wohnung.ogg"
+},
+"Wohnzimmer": {
+"a": "Jeuwre",
+"f": "wohnzimmer.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Wohnzimmer.ogg"
+},
+"Wolf": {
+"a": "Balû",
+"f": "wolf.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Wolf.ogg"
+},
+"Wolke": {
+"a": "Kampy",
+"f": "wolke.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Wolke.ogg"
+},
+"Wolle": {
+"a": "Jeuwre",
+"f": "wolle.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Wolle.ogg"
+},
+"Wort": {
+"a": "User:Tosca",
+"f": "wort.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Wort.ogg"
+},
+"Wunde": {
+"a": "Jeuwre",
+"f": "wunde.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Wunde.ogg"
+},
+"Wunsch": {
+"a": "Jeuwre",
+"f": "wunsch.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Wunsch.ogg"
+},
+"Wurst": {
+"a": "Kampy",
+"f": "wurst.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Wurst.ogg"
+},
+"Wut": {
+"a": "Kampy",
+"f": "wut.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Wut.ogg"
+},
+"Wörterbuch": {
+"a": "Jeuwre",
+"f": "woerterbuch.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-W%C3%B6rterbuch.ogg"
+},
+"Wüste": {
+"a": "Jeuwre",
+"f": "wueste.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-W%C3%BCste.ogg"
+},
+"Zahn": {
+"a": "Kampy",
+"f": "zahn.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Zahn.ogg"
+},
+"Zahnbürste": {
+"a": "Jeuwre",
+"f": "zahnbuerste.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Zahnb%C3%BCrste.ogg"
+},
+"Zebra": {
+"a": "Kampy",
+"f": "zebra.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Zebra.ogg"
+},
+"Zeh": {
+"a": "Jeuwre",
+"f": "zeh.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Zeh.ogg"
+},
+"Zeit": {
+"a": "Dinock90",
+"f": "zeit.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Zeit.ogg"
+},
+"Zeitschrift": {
+"a": "Jeuwre",
+"f": "zeitschrift.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Zeitschrift.ogg"
+},
+"Zeitung": {
+"a": "Jeuwre",
+"f": "zeitung.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Zeitung.ogg"
+},
+"Zelt": {
+"a": "",
+"f": "zelt.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Zelt.ogg"
+},
+"Zentrum": {
+"a": "Jeuwre",
+"f": "zentrum.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Zentrum.ogg"
+},
+"Zeugnis": {
+"a": "Jeuwre",
+"f": "zeugnis.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Zeugnis.ogg"
+},
+"Ziege": {
+"a": "T.Voekler",
+"f": "ziege.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Ziege.ogg"
+},
+"Ziel": {
+"a": "joni",
+"f": "ziel.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Ziel.ogg"
+},
+"Zimmer": {
+"a": "Jeuwre",
+"f": "zimmer.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Zimmer.oga"
+},
 "Zitrone": {
 "a": "Kampy",
 "f": "zitrone.mp3",
 "l": "CC BY-SA 3.0",
 "s": "https://commons.wikimedia.org/wiki/File:De-Zitrone.ogg"
+},
+"Zoll": {
+"a": "Jeuwre",
+"f": "zoll.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Zoll.ogg"
+},
+"Zoo": {
+"a": "Jeuwre",
+"f": "zoo.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Zoo.ogg"
+},
+"Zucker": {
+"a": "Kampy",
+"f": "zucker.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Zucker.ogg"
+},
+"Zug": {
+"a": "No machine-readable author provided. Redlinux assumed (based on copyright claims).",
+"f": "zug.mp3",
+"l": "Public domain",
+"s": "https://commons.wikimedia.org/wiki/File:De-R%C3%B6tz-Zug.oga"
+},
+"Zukunft": {
+"a": "Kampy",
+"f": "zukunft.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Zukunft.ogg"
+},
+"Zunge": {
+"a": "Kampy",
+"f": "zunge.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Zunge.ogg"
+},
+"Zwiebel": {
+"a": "Gbeckmann",
+"f": "zwiebel.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Zwiebel.ogg"
+},
+"Zwilling": {
+"a": "Jeuwre",
+"f": "zwilling.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-Zwilling.ogg"
+},
+"Ärger": {
+"a": "Jeuwre",
+"f": "aerger.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-%C3%84rger.ogg"
+},
+"Ärztin": {
+"a": "Jeuwre",
+"f": "aerztin.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-%C3%84rztin.ogg"
+},
+"Öffnungszeit": {
+"a": "Speaker: Sebastian Wallroth Recorder: Sebastian Wallroth",
+"f": "oeffnungszeit.mp3",
+"l": "CC0",
+"s": "https://commons.wikimedia.org/wiki/File:LL-Q188_(deu)-Sebastian_Wallroth-%C3%96ffnungszeit.wav"
+},
+"Öl": {
+"a": "Jeuwre",
+"f": "oel.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-%C3%96l.ogg"
+},
+"Überraschung": {
+"a": "Kampy",
+"f": "ueberraschung.mp3",
+"l": "CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-%C3%9Cberraschung.ogg"
+},
+"Überstunde": {
+"a": "Jeuwre",
+"f": "ueberstunde.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-%C3%9Cberstunde.ogg"
+},
+"Überweisung": {
+"a": "Jeuwre",
+"f": "ueberweisung.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-%C3%9Cberweisung.ogg"
+},
+"Übung": {
+"a": "Jeuwre",
+"f": "uebung.mp3",
+"l": "CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:De-%C3%9Cbung.ogg"
 }
 }
