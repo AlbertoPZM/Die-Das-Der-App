@@ -350,7 +350,7 @@ function unlock(){if(unlocked)return;unlocked=true;for(const el of [SFX.ok,SFX.b
 addEventListener('pointerdown',unlock,{capture:true});addEventListener('keydown',unlock,{capture:true});
 let AUD={},curAudio=null;
 try{fetch('audio/index.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).then(j=>{AUD=j&&typeof j==='object'?j:{};if($('v-set').classList.contains('on'))renderSet();else if(mode==='q'&&cur&&!cur.empty&&AUD[cur.w]){const s=document.querySelector('#card .spk');if(s)s.classList.add('real')}}).catch(()=>{})}catch(e){}
-function playRec(w){const a=AUD[w.w];if(!a||!a.f||!recEl)return false;try{if(hasTTS&&(speechSynthesis.speaking||speechSynthesis.pending))speechSynthesis.cancel();recEl.pause();recEl.muted=false;recEl.src='audio/'+encodeURIComponent(a.f);const p=recEl.play();if(p&&p.catch)p.catch(()=>{});return true}catch(e){return false}}
+function playRec(w,fb){const a=AUD[w.w];if(!a||!a.f||!recEl)return false;try{if(hasTTS&&(speechSynthesis.speaking||speechSynthesis.pending))speechSynthesis.cancel();recEl.pause();recEl.muted=false;recEl.src='audio/'+encodeURIComponent(a.f);const p=recEl.play();if(p&&p.catch)p.catch(()=>{if(fb)say(fb)});return true}catch(e){return false}}
 const phrase=(w,g)=>(w.fr?w.fr[0]+' ':'')+CASES[w.c][g]+' '+form(w,w.c)+(w.fr?w.fr[1]:'');
 
 function showCard(){
@@ -424,7 +424,7 @@ function answer(g,from){
   const card=$('card');
   if(ok){
     p[0]++;save();
-    sfx(true);if(S.set.autoSpeak&&!playRec(w))say(phrase(w,(g===w.g||g===w.alt)?g:w.g));
+    sfx(true);if(S.set.autoSpeak){const ph=phrase(w,(g===w.g||g===w.alt)?g:w.g);if(!playRec(w,ph))say(ph)}
     const now=isM(w.k),gg=(g===w.g||g===w.alt)?g:w.g;
     if((w.alt&&p[0]<=2)||(!w.alt&&NOTES[w.w]&&p[0]<=1)){card.classList.add('anim');card.style.transform='';setTimeout(()=>{card.classList.remove('anim');reveal(gg,true)},from?160:0);return}
     const ph=w.fr?`${esc(w.fr[0])} <span class="g-${gg}" style="filter:brightness(1.25)">${A[gg]}</span> ${esc(form(w,w.c))}${esc(w.fr[1])}`:`<span class="g-${gg}" style="filter:brightness(1.25)">${A[gg]}</span> ${esc(w.w)} · ${esc(tr(w))}`;
@@ -436,7 +436,7 @@ function answer(g,from){
     setTimeout(showCard,200);
   }else{
     p[0]=0;p[1]++;save();
-    sfx(false);if(S.set.autoSpeak&&!playRec(w))say(phrase(w,w.g));
+    sfx(false);if(S.set.autoSpeak){const ph=phrase(w,w.g);if(!playRec(w,ph))say(ph)}
     card.classList.add('anim');card.style.transform='';
     setTimeout(()=>{card.classList.remove('anim');reveal(g)},from?160:0);
   }
@@ -457,7 +457,7 @@ function next(){showCard()}
     if(g&&(fast||(g==='n'?-dy>90:Math.abs(dx)>90))){answer(g,[dx,Math.min(dy,dy*.35)])}
     else{card.classList.add('anim');card.style.transform='';pillState();const t=$('tint');if(t)t.style.opacity=0}};
   card.addEventListener('pointerup',end);card.addEventListener('pointercancel',e=>{if(!drag||e.pointerId!==id)return;drag=false;card.classList.add('anim');card.style.transform='';if(mode==='q')pillState();const tt=$('tint');if(tt)tt.style.opacity=0});
-  card.addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(!b)return;if(b.dataset.act==='spk'){e.stopPropagation();if(cur&&!cur.empty&&!playRec(cur))say(mode==='reveal'?phrase(cur,cur.g):form(cur,cur.c));return}if(b.dataset.act==='lib')go('lib');if(b.dataset.act==='rev'){reviewAll=true;showCard()}});
+  card.addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(!b)return;if(b.dataset.act==='spk'){e.stopPropagation();if(cur&&!cur.empty){const tx=mode==='reveal'?phrase(cur,cur.g):form(cur,cur.c);if(!playRec(cur,tx))say(tx)}return}if(b.dataset.act==='lib')go('lib');if(b.dataset.act==='rev'){reviewAll=true;showCard()}});
   for(const p of document.querySelectorAll('.pill'))p.addEventListener('click',()=>answer(p.dataset.g));
   addEventListener('keydown',e=>{if(!$('v-play').classList.contains('on')||e.target.tagName==='INPUT')return;
     const g={ArrowLeft:'f',ArrowRight:'m',ArrowUp:'n'}[e.key];
@@ -596,6 +596,7 @@ addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden'&
 }catch(e){ref=null}})();
 
 showCard();
+try{if('serviceWorker' in navigator&&location.protocol==='https:'&&window.self===window.top)navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}
 }
 </script>
 </body>
